@@ -159,13 +159,14 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 ### Requisite Assets 
 - List all required assets with rationale
 
-#### Audio
+#### Audio Requirements
 
 | Asset Type | Number Required | Rationale |
 |------------|----------------:|-----------|
 | Background music | 7 | We have 6 levels with unique look and feel, plus our menu/pause screen, therefore we require at least 6 distinct pieces of background audio for the levels and one for the menu. |
 
-#### Visual (Models, Sprites, Menu icons, etc.)
+#### Visual Requirements(Models, Sprites, Menu icons, etc.)
+| ID: | Type: Non-Functional|
 
 
 ## Usability and Humanity Requirements
