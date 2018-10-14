@@ -167,6 +167,8 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 
 #### Visual Requirements(Models, Sprites, Menu icons, etc.)
 | ID: | Type: Non-Functional|
+|-----|---------------------|
+|PUC:1,9,18|Originator: Zuodong Xie|
 
 
 ## Usability and Humanity Requirements
