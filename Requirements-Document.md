@@ -211,10 +211,34 @@ constrained by an external party)?
 
 
 ## Project Schedule
-- Break project down into a list of tasks and schedule them appropriately
+
+Tasks | Date Required | components
+|------------|-----:|---------------------|
+High Concept Document(Rev 0) | 23-Sep |First revision of the overall game concept
+Sales Pitch Demo | 02-Oct |Demo general idea of the game
+Develop basic prototypes | 11-Oct |Develop controllable characters and shooting physics
+Game Requirements (Rev 0) | 16-Oct | First revision of the general system requirements
+Design and develop first puzzle | 23-Oct | First puzzle of the game
+Develop basic prototypes of NPC and enemy | 28-Oct | Add NPC and enemy
+Design art and audio style of the game | 08-Nov | Design Art and Audio would be used in the game
+Design the story | 15-Nov | Design the story
+Prepare audio and art stuff needed in the game | 22-Nov | Finish all art and audio needed in the game
+Add audio and art stuff into the game | 25-Nov | add audio and art into prototype
+Design and develop Second puzzle | 30-Nov | second puzzle
+Design and develop third puzzle | 06-Dec | third puzzle
+Add dialogue to characters | 13-Dec | Add dialogue to characters to match story
+Modify environment | 18-Dec | Modify environment to match story
+Demo (Rev 0) | TBD | First Demonstration of the game
+Implementation (Rev 0) | TBD | First revision of the game implementation
+validation and verification (Rev 0) | TBD | First revision of a verification and validation plan
+Concept and all Requirements (Rev 1) | TBD | Final revision of the high concept document and requirements
+Implementation (Rev 1) | TBD | Final revision of the game implementation
+validation and verification (Rev 1) | TBD | Final revision of a verification and validation plan
+Demo (Rev 1) | TBD | Final Demonstration of the game
 
 
-## Risks - Identify any risks to the success of your project or its quality
+
+## Risks
 
 * Imbalance of puzzle design. We may not have enough time to balance two players’ experience during designing puzzles.
 * Low quality or loss of art stuff. All the team members are not good at art.
@@ -222,7 +246,7 @@ constrained by an external party)?
 
 
 
-## Costs - Identify any costs (money/time) necessary for you to complete your project
+## Costs
 
 Time - Project is planned to take 6 months to build. We need to finish a number of PUCs, amount of code, amount of drawing pictures and models, debug and test during the 6 months. April 2018 is the deadline of the game.
 Money - Money is not necessary in this game. We are using a free game engine - Unity, free asset modelling tool - 3dsMax to build our game. We may need to buy audio and art stuff if it is necessary.
