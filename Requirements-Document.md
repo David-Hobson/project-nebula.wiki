@@ -1,12 +1,16 @@
 # Requirements Document (Rev \#)
 
-Prepared by: *Team Name*
+Prepared by: Team Nebula
 
-Team Member 1 - Student \#
+David Hobson - 001412317 \#
 
-Team Member 2 - Student \#
+Zuodong Xie  - 001414623 \#
 
-Team Member 3 - Student \#
+Zhenjiang Yang  - 001431873 \#
+
+Connor Simpson - 001328612 \#
+
+Karnvir Bining - 001422852 \#
 
 **Instructor**: Dr. Jacques Carette
 
