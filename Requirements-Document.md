@@ -90,7 +90,7 @@ Karnvir Bining - 001422852 \#
 ### Product Use Case (PUC) Table
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|-----------|------------|-----------------|
-1 | Start a New Game | Player1 | Key Input(IN), Initial Game Conditions(OUT)
+1 | Start a New Game | Player1 | Key Input(IN), Initial Game | Conditions(OUT)
 2 | Exit In-Game World | Player1 or Player2 | Key Input(IN), Game Start Menu(OUT)
 3 | Exit Game | Player1 or Player2 | Key Input(IN)
 4 | Movement In-Game | Player1 and Player2 | 2D Velocity Vector(IN), 2D Position Vector(OUT)
