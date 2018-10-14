@@ -214,12 +214,19 @@ constrained by an external party)?
 - Break project down into a list of tasks and schedule them appropriately
 
 
-## Risks
-- Identify any risks to the success of your project or its quality
+## Risks - Identify any risks to the success of your project or its quality
+
+* Imbalance of puzzle design. We may not have enough time to balance two players’ experience during designing puzzles.
+* Low quality or loss of art stuff. All the team members are not good at art.
+* Inappropriate audio for the game. It is possible that we cannot find appropriate audio because of copyright.
 
 
-## Costs
-- Identify any costs (money/time) necessary for you to complete your project
+
+## Costs - Identify any costs (money/time) necessary for you to complete your project
+
+Time - Project is planned to take 6 months to build. We need to finish a number of PUCs, amount of code, amount of drawing pictures and models, debug and test during the 6 months. April 2018 is the deadline of the game.
+Money - Money is not necessary in this game. We are using a free game engine - Unity, free asset modelling tool - 3dsMax to build our game. We may need to buy audio and art stuff if it is necessary.
+
 
 
 ## User Documentation and Training
