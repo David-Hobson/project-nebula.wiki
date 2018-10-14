@@ -89,8 +89,41 @@ Karnvir Bining - 001422852 \#
 
 ### Product Use Case (PUC) Table
 | PUC | PUC Name | Actor(s) | Input/Output |
-|:---:|----------|----------|--------------|
-| | | | |
+|:---:|-----------|------------|-----------------|
+1 | Start a New Game | Player1 | Key Input(IN), Initial Game Conditions(OUT)
+2 | Exit In-Game World | Player1 or Player2 | Key Input(IN), Game Start Menu(OUT)
+3 | Exit Game | Player1 or Player2 | Key Input(IN)
+4 | Movement In-Game | Player1 and Player2 | 2D Velocity Vector(IN), 2D Position Vector(OUT)
+5 | Firing weapons | Player1 and Player2 | Key Input(IN), 2D position vector(IN), 2D projectile object(OUT)
+6 | Upgrading Weapons | Player1 | Key Input(IN), Success Boolean(OUT)
+7 | Player Dies | Player1 & Player2 | Failure Message(OUT)
+8 | Killing Enemy | Player1 or Player2 | Key input(IN), 3D position vector(IN), success Boolean(OUT)
+9 | Displaying Game Settings | Player1 or Player2 | Key input(IN), current game settings(OUT)
+10 | Interacting with NPCs | Player1 or Player2 | Key input(IN), NPC action(OUT)
+11 | Moving between rooms in levels | Player1 and Player2 | 2D velocity vector(IN), 2D position vector(OUT)
+12 | Completing level | Player1 and Player2  | Success message(OUT) World map(OUT)
+13 | Collecting artifact | Player1 or Player2 | 2D position vector(IN), success message(OUT)
+14 | Collecting nebulite | Player1 or Player2 | 2D position vector(IN), success Boolean(OUT), nebulite count Integer(OUT)
+15 | Pausing | Player1 or Player2 | Key input(IN), Pause menu(OUT)
+16 | Changing the Game Settings | Player1 or Player2 | Key input(IN), success Boolean(OUT), current game settings(OUT)
+17 | Selecting level | Player1 | Key input(IN), level conditions(OUT)
+18 | Choosing character | Player1 and Player2 | Key input(IN), 
+19 | Defeating boss | Player1 or Player2 | Success message(OUT), success Boolean(OUT)
+20 | Solving puzzle | Player1 or Player2 | Success message(OUT), success Boolean(OUT)
+21 | Dodging | Player1 and Player2 | Key input(IN), 2D position vector(OUT)
+22 | Taking damage | Player1 or Player2 | 2D position vector(IN), success
+23 | Healing HP | Player1 or Player2 | 2D position vector(IN), Success Boolean(OUT)
+24 | Saving Game Data | Player1 or Player2 | Key input(IN), success Boolean(OUT)
+25 | Adding Player 2 | Player2 | Key input(IN), success message(OUT)
+26 | Equipping Weapon | Player1 and Player2 | Key input(IN), success message(OUT)
+27 | Loading a Saved Game | Player1 | Key input(IN), saved game conditions(OUT)
+28 | Using Map | Player1 or Player2 | Key input(IN), World map(OUT)
+29 | Viewing Player Status | Player1 or Player2 | Key input(IN), Player status(OUT)
+30 | Using Items | Player1 or Player2 | Key input(IN), success Boolean(OUT)
+31 | Viewing Action Log | Player1 or Player2 | Key input(IN), action log(OUT)
+32 | Unpausing the Game | Player1 or Player2 | Key input(IN)
+33 | Controlling Cutscenes | Player1 or Player2 | Key input(IN)
+
 
 ### Individual Product Use Cases
 - Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
