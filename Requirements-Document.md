@@ -225,12 +225,32 @@ constrained by an external party)?
 ## User Documentation and Training
 
 ### User Documentation Requirements
+The project will provide a document outlining the operating system, Unity Development Kit  Version and the default controls mapped on the controller. 
 
 ### Training Requirements
-
+The game will not require training to use as the game will utilize the same devices as other games.
 
 ## Waiting Room
-- Things you would like to implement if there is time
+The game will only require ten minutes of meaningful gameplay for demonstration resulting in some of the components not being completed. 
 
+Known components that might not be fully developed include:
+* Power up pickups ()
+* Matching quality of art assets ()
+* Personalization of controller button layout ()
+* Customizable individual player mission loadout ()
+* Bonus Challenges ()
+* Audio and video setting customization ()
+
+Known components that might not be developed at all include:
+* Adjustable difficulty scaling ()
+* Interaction with non plot related objects ()
+* Respawn the player upon death ()
+* Game assets past Level X 
+* Story assets past Level X 
+* Story components not connected to main plot ie. side quests or secrets
+* Saving and loading the game ()
+* Different camera modes ()
 
 ## Ideas for Solutions
+* Rooms can be created as tiles and reused.
+* 3dsMax can be used to create the NPCs.
