@@ -75,21 +75,58 @@ The game must be completed by the end of the McMaster 2019 Winter Term. Furtherm
 There are no budget constraints for the project.
 
 ## Naming Conventions and Terminology
-- Abbreviations and specific (game/dev-related) terminology
 
+### Couch Co-op
+A style of game where two players work together to complete a goal. Players will sit together and be looking at the screen thus the “couch” name is added.
+
+### Non-Playable Character (NPC)
+A video game character that is controlled by the game's artificial intelligence (AI) rather than by a gamer.
+
+### Unity (Game Engine)
+Unity is a cross-platform game engine developed by Unity Technologies. The version that is used is Unity 2018.2.11.
+
+### Personal Computer (PC)
+A personal computer (PC) is a multi-purpose computer whose size, capabilities, and price make it feasible for individual use.
+
+### PlayStation 4 (PS4)
+PlayStation 4 (PS4) is an eighth-generation home video game console developed by Sony Interactive Entertainment. 
+
+### DualShock 4 (DS4)
+A line of gamepads with vibration-feedback and analog controls developed by Sony Interactive Entertainment for the PlayStation family of systems.
+
+### Hit Points/Health Points (HP)
+A counter system used to determine the status of an in game character. When the counter reach zero, the player dies/faints.
+
+### World Level
+A level that is in a specific world. Each world will have a set of world levels, and the game will have a set of worlds.
 
 ## Relevant Facts and Assumptions
 - Ex. Assumptions about game genre, controller support on OS, etc.
 
 ### Relevant Facts
 
+Unity has support for DualShock 4 controllers and Xbox One Controllers, these can be changed if needed.
+
 ### Assumptions
 
+Two player input will be achieved by having two controllers connected to the computer that the game is running on.
+The controllers used will be DualShock 4 controllers.
+The Aluben Mission will not be commercially released.
+Models and assets may not be original.
+There will be a minimum of 15 minutes of gameplay in the final product.
 
 ## The Scope of the Work
 
 ### Existing Inspirations
-- Games that inspired this one.
+#### Enter the Gungeon
+The overall mechanics of The Aluben Mission are heavily inspired from Enter the Gungeon. This includes the top down shooter style, where the player controls a character on the screen. Along with minor RPG mechanics that are added to the game. 
+
+#### Overcooked
+Allowing the players to divide themselves into to their own tasks to complete a common goal. Similar to Enter the Gungeon, Overcooked features a top down view and movement mechanics that will be similar to The Aluben Mission.
+
+#### Portal 2
+Players will move on their own and will need to work together in order to solve puzzles and complete challenges.
+
 
 ### Context of the Work
 - Motivating factors to keep in mind during development 
