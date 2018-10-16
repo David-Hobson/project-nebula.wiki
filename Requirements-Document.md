@@ -222,79 +222,255 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 
 
 ## Usability and Humanity Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
 
 ### Ease of Use Requirements
 
+ID: 11-1 | Type: Non-functional (Usability and Humanity
+|-----|-----|
+PUC: 4,5,21 | Originator: Zhenjiang Yang
+Description | The players should be able to control the game easily.
+Rationale | The game should be easy and responsive to play.
+Fit Criterion | The players should be able to easily control the game after a short tutorial.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
 ### Personalization Requirements
-- Ex. Changing video/audio settings, character customization, etc.
+ID: 11-2 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: 9 | Originator: David Hobson
+Description | The players can change audio settings.
+Rationale | The players should be able to switch to most comfortable audio settings.
+Fit Criterion | The players can change the volume of audio during gaming.
+Satisfaction: 3 Dissatisfaction: 3 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 11-3 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: N/A | Originator: Connor Simpson
+Description | The players can change input devices.
+Rationale | Different players have different preferences for controllers.
+Fit Criterion | The players can choose X-Box, DualShock 4 or PS4 controller to play the game.
+Satisfaction: 3 Dissatisfaction: 2 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 11-4 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: N/A | Originator: Karnvir Bining
+Description | The players should be able to customize controls.
+Rationale | Different players have different preference for keybindings. 
+Fit Criterion | The players can customize their controls.
+Satisfaction: 2 Dissatisfaction: 1 | Priority: Low
+Conflicts: N/A | Supporting Material: N/A
+
+
+ID: 11-5 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: 17 | Originator: Karnvir Bining
+Description | The players should be able to change the difficulty of the game. 
+Rationale | The players can enjoy the game easily if they do not want too much challenges.
+Fit Criterion | The players can change the difficulty at the start of each level.
+Satisfaction: 2 Dissatisfaction: 1 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
 
 ### Learning Requirements
 
+ID: 11-6 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: 1-33 | Originator: David Hobson
+Description | The game should be attractive to gamers of all skill levels.
+Rationale | In order to satisfy the most customers, the game should be fun enough for all players.
+Fit Criterion | Inexperienced gamers will be able to familiar with the game after a short tutorial.
+Satisfaction: 2 Dissatisfaction: 1 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
 ### Understandability and Politeness Requirements
 
-### Accessibility Requirements
+ID: 11-7 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: N/A | Originator Connor Simpson
+Description | The game will use English as the main language.
+Rationale | The user should be able to understand everything in the game with only an understanding of English.
+Fit Criterion | Player should be able to read and understand the game without training.
+Satisfaction: 4 Dissatisfaction: 4 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
 
+### Accessibility Requirements
+The game has no accessibility requirements.
 
 ## Performance Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
-
 ### Speed and Latency Requirements
+
+ID: 12-1 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: 8 | Originator: Karnvir Bining
+Description | Defeated enemies should disapear after three (3) seconds.
+Rationale | Defeated characters should be removed to free up system resources and highlight threats still alive.
+Fit Criterion | When a character dies it is removed from the level.
+Satisfaction: 4 Dissatisfaction: 4 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 12-2 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: 4,5 | Originator: Zhenjiang Yang
+Description | The game must calculate player input in real time.
+Rationale | The game is not turn based RPG, it is necessary to calculate everything in real time.
+Fit Criterion | The players should not feel delay between input and visual feedback from the game.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
 
 ### Precision or Accuracy Requirements
 
+ID: 12-3 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: 5 | Originator: Zhenjiang Yang
+Description | Shooting is accurate and percise.
+Rationale | The gun's projectiles should go where the player expects and intends while playing.
+Fit Criterion | The players should not feel a disconnect between where they were aiming and where the shots went.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
+
 ### Reliability and Availability Requirements
+
+ID: 12-4 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: N/A | Originator: David Hobson
+Description | The game must be completely playable
+Rationale | The players will have a complete gameplay experience and the game should not crash during playing the game.
+Fit Criterion | The players will not experience unnecessary pauses or crashes during the game.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
 
 ### Robustness or Fault Tolerance Requirements
 
+ID: 12-5 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: N/A | Originator Connor Simpson
+Description | The game must not crash even if the players presses the wrong key.
+Rationale | The players might accidently press the wrong key during the game. The wrong key might lead to an incorrect action but the game must not crash.
+Fit Criterion | The game will respond to every players’ input.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
+
 ### Capacity Requirements
+
+This product does not have any capacity requirements.
 
 ### Scalability and Extensibility Requirements
 
+This product does not include any scalability and extensibility requirements.
+
 ### Longevity Requirements
+
+ID: 12-6 | Type: Non-functional (Performance)
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game must have at least 10 minutes of gameplay
+Rationale | The initial version of the game must be able to be played for a minimum of ten minutes.
+Fit Criterion | The player will be able to explore the whole map, solve the puzzle and fight the boss.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
+
 
 
 ## Operational and Environmental Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
-
 ### Release Requirements
-Ex. Hardware, audio levels, lighting levels, etc.
+
+ID: 13-1 | Type: Non-Functional (Operational and Environmental)
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game will be released to demonstrate the game to the stakeholders
+Rationale | The goal of the game is to present a ten-minute demonstration to the professor and teaching assistant.
+Fit Criterion | The game will feature a minimum of ten minutes of gameplay time.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
+
 
 ### Expected Physical Environment
+
+ID: 13-2 | Type: Non-functional (Operational and Environmental)
+|-----|-----|
+PUC: N/A | Originator: Zhenjiang Yang
+Description: | The game should be able to run on Windows and Mac OS computer
+Rationale | The game must be able to be ran and tested by others
+Fit Criterion | Players should be able to run this game after installing the game.
+Satisfaction: 5 Dissatisfaction: 5 | Priority High
+Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
 
 
 ## Maintainability and Support Requirements
 
 ### Maintenance Requirements
+The game does not have any maintenance requirements. After the graded presentation, there will be no further updates to the game.
 
 ### Supportability Requirements
+The game does not contain any supportability requirements. 
 
 ### Adaptability Requirements
-
+The game does not have any adaptability requirements as it only needs to work on the computers it is developed on. 
 
 ## Security Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
+The game has no security requirements.
 
 ## Cultural Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
+
+ID: 16-1 | Type: Non-Functional (Cultural)
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall not deliver any offense to any religious or ethnic group
+Rationale | Insulting any religious or ethnic group causes conflicts and limits the potential user base.
+Fit Criterion | The game will not deliver any offense to any religious or ethnic group
+Satisfaction: 2 Dissatisfaction: 5 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 16-2 | Type: Non-Functional (Cultural)
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall follow industry-standard game conventions, including relevant cultural standards for a game being developed and used in Canada.
+Rationale | Games that do not follow industry-standard game conventions are not as successful as those that do.
+Fit Criterion | The game will follow industry-standard game conventions and cultural standards for a game being developed and used in Canada.
+Satisfaction: 3 Dissatisfaction: 4 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
 
 ## Legal Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
-
 ### Compliance Requirements
-- Do you need your product to comply with any licensing requirements or other
-imposed requirements?
+| ID: 17-1 | Type: Non-Functional (Legal) |
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall adhere to all terms and conditions set out by Unity.
+Rationale | Unity license terms and agreements must be followed.
+Fit Criterion | Unity license terms and agreements will be followed.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
+
+| ID: 17-2 | Type: Non-Functional (Legal) |
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall adhere to all terms and conditions set out by the course and McMaster University’s Academic Integrity regulations.
+Rationale | McMaster University’s Academic Integrity regulations must be followed.
+Fit Criterion | McMaster University’s Academic Integrity regulations will be followed.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
+
+| ID: 17-3 | Type: Non-Functional (Legal) |
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall adhere to all terms and conditions of the Creative Commons license.
+Rationale | The product must follow Creative Commons terms.
+Fit Criterion | The product will follow Creative Commons terms.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
 
 ### Standards Requirements
-- Do you need your product to comply with existing standards (or standards
-constrained by an external party)?
 
+ID: 17-4 | Type: Non-Functional (Legal)
+|-----|-----|
+PUC: N/A | Originator: Zuodong Xie
+Description | The game shall adhere to standards set by the professor.
+Rationale | The professor has expected standards of the developed game.
+Fit Criterion | The game will follow standards set by the professor and the teaching assistant.
+Satisfaction: 3 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
 
 ## Project Schedule
 
