@@ -103,8 +103,19 @@ A counter system used to determine the status of an in game character. When the 
 ### World Level
 A level that is in a specific world. Each world will have a set of world levels, and the game will have a set of worlds.
 
+### Loot/Items
+Items in the game world that can be collected by the player. This may include Nebulite, Health Packs, Weapons, Ammo, etc...
+
+### Nebulite
+The main currency for the game, which can be exchanged for upgrades, weapons, and other various loot/items.
+
+### Artifacts
+An ancient relic that is needed for the Aluben race and is an item for overall progression in the game. An artifact is collected at the end of every world after completing the world challenge.
+
+### Aluben(s)
+An ancient and wise intelligent species that has been around for many millenium. The Aluben race is very powerful and is said to be long forgotten.
+
 ## Relevant Facts and Assumptions
-- Ex. Assumptions about game genre, controller support on OS, etc.
 
 ### Relevant Facts
 
