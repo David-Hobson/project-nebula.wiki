@@ -425,6 +425,9 @@ Outcome | Inventory is open and items with their counts and descriptions can be 
 
 
 ## Functional Requirements
+
+Primary focus for the Functional Requirements is for the 2 player co-op gameplay mode, and therefore this is the primary gameplay mode, there are no alternate gameplay modes currently.
+
 ID: F-1 | Type: Functional
 | ------ | ----- |
 PUC: 1 |Originator: Karnvir Bining(October 15, 2018)
