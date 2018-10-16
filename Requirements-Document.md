@@ -863,68 +863,34 @@ F-18 to F-21,
 F-25 - F-30,
 F-34 - F-46
 
-### Core Mechanics
-- Functional reqs related to the core mechanics of your game
-
-#### Primary Gameplay Mode
-- FRs related to the main game mode
-- Don't forget game progression/win conditions/etc (link to high-concept if possible)
-
-#### Alternate Game Modes
-- FRs related to alternate game modes if applicable
-
-### Menus and other Systems
-- FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
-
-
 ## Look and Feel Requirements
 ### Appearance Requirements
 
 ID: 9-1 | Type: Non-functional (Look and Feel)
 |-----|-----|
 PUC: N/A | Originator: David Hobson
-Description | The game should follow industry standard for puzzle games
-Rationale | The player must feel easy to play and access the game
+Description | The game should follow industry standards for top down shooter games.
+Rationale | The game must feel easy to play. It shouldn't feek unfamilar to those familar with the genre. 
+Fit Criterion | The game will include a title screen, top down camera, and projectile dodging. 
 Satisfaction: 4 Dissatisfaction: 3 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
 
-
+### Style Requirements
 ID: 9-2 | Type: Non-functional (Look and Feel)
 |-----|-----|
-PUC: 18, 25 | Originator: Connor Simpson
-Description | All characters are cartoon style
-Rationale | Cartoon style is accepted by all ages
-Fit Criterion | Both character or NPC should be cartoon style.
-Satisfaction: 1 Dissatisfaction: 1 | Priority: Very Low
+PUC:9,28 | Originator: Zuodong Xie
+Description | The UI must be simple and intuitive.
+Rationale | The players should be able to understand the interface without further learning.
+Fit Criterion | The players should be able to notice all information needed for battle just with a glance.
+Satisfaction: 3 Dissatisfaction: 3 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
-
 
 ID: 9-3 | Type: Non-functional (Look and Feel)
 |-----|-----|
-PUC: 11,28,30 | Originator: Karnvir Bining
-Description | The environment of the whole game is space
-Rationale | The story of the game happens in space.
-Fit Criterion | All players shall notice special scenery that only existed in space, for example black hole.
-Satisfaction: 4 Dissatisfaction: 3 | Priority: Medium
-Conflicts: N/A | Supporting Material: N/A
-
-### Style Requirements
-ID: 9-4 | Type: Non-functional (Look and Feel)
-|-----|-----|
-PUC:9,28,29 | Originator: Zuodong Xie
-Description | The UI must be simple and intuitive
-Rationale | The player should be able to understand the interface without further learning
-Fit Criterion | The players should be able to notice all information needed for battle just with a glance
-Satisfaction: 3 Dissatisfaction: 3 | Priority: Medium
-Conflicts: N/A | Supporting Material: N/A
-
-
-ID: 9-5 | Type: Non-functional (Look and Feel)
-|-----|-----|
 PUC: 13,14 | Originator: Zhenjiang Yang
-Description | The game should have an adventure feel
-Rationale | The game world is set in space. Space is full of mystery. 
-Fit Criterion | The player can choose different road to trigger different story.
+Description | The game should be set in a sci-fi space envrionment.
+Rationale | The game world is set in a sci-fi space future. 
+Fit Criterion | There are celestial objects, futurstic technology and alien creatures.
 Satisfaction: 4 Dissatisfaction: 3 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
 
@@ -932,54 +898,23 @@ Conflicts: N/A | Supporting Material: N/A
 ### Requisite Assets 
 #### Audio
 
-ID: 10-1 | Type: Non-Functiona
-|-----|-----|
-PUC: 1,8 | Originator: Zuodong Xie
-Asset Type: Background Music | Number Required: 2
-Description | The game must have audios playing in the background, one for the menu, and one for the battles.
-Rationale | The players want to feel the intensity of the game and the progress they are making in the game.
-Fit Criterion | When players browsing the menu, and exploring the maze.
-Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
-Conflicts: N/A | Supporting Material: N/A
-
-ID: 10-2 | Type: Non-Functional
-|-----|-----|
-PUC: 5 | Originator: Zuodong Xie
-Asset Type: Shooting Bullet Sound | Number Required: 1
-Description | The bullets must have a sound with it
-Rationale | The players want to know if they are shooting bullets or not.
-Fit Criterion | When players fire their weapon.
-Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
-Conflicts: N/A | Supporting Material: N/A
+| Asset Type | Number Required | Rationale |
+|------------|----------------:|-----------|
+Background Music | 5+ | We will have at least 3 levels, plus main menu and boss theme.
+Shooting Sound | 3 | Guns should have a sound when they fire with different guns having a different sound.
+Character Hit sound | 4 | 1 for players, 3 for enemies so there is a variety of effects.
+Walking sound | 3 | Sound when the players walks on different surfaces (rock, metal, grass).
+Teleporting sound | 1 | Sound for player using the teleporter.
+Enemies dying | 5 | Boss, player and 3 enemies.
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
-ID: 10-3 | Type: Non-Functional
-|-----|-----|
-PUC: 1,9,18 | Originator: Zuodong Xie
-Description | The game must be built by models.
-Rationale | The players want to know the environment of the game they are playing, they need to have a visualization of what the game looks like. 
-Fit Criterion | When players play the game
-Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
-Conflicts: N/A | Supporting Material: N/A
+| Asset Type | Number Required | Rationale |
+|------------|----------------:|-----------|
+Character Models | 6+ | 2 for the players, 4+ of enemy models for enemy variety, aliens, robots, etc.
+Menus | 6 | Main Menu, Pause Menu, Upgrade Menu, Pause Menu, Settings Menu, Level Select Menu.
+Object Sprites | 8 | Nebulite, Teleporter, 3 + Artifact, 3+ Weapons.
 
-ID: 10-4 | Type: Non-Functional
-|-----|-----|
-PUC: 9,28 | Originator: Zuodong Xie
-Description | The game must have menus
-Rationale | The players need to know where to start the game, where to pause, where to upgrade their items.
-Fit Criterion | When players start the game
-Satisfaction: 4 Dissatisfaction: 3 | Priority: High
-Conflicts: N/A | Supporting Material: N/A
-
-ID: 10-5 | Type: Non-Functional
-|-----|-----|
-PUC: 18,25 | Originator: Zuodong Xie
-Description | The game must have characters (sprites).
-Rationale | The players want to know what their characters look like.
-Fit Criterion | Players can see their character while playing the game.
-Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
-Conflicts: N/A | Supporting Material: N/A
 ## Usability and Humanity Requirements
 
 ### Ease of Use Requirements
@@ -989,7 +924,7 @@ ID: 11-1 | Type: Non-functional (Usability and Humanity
 PUC: 4,5,21 | Originator: Zhenjiang Yang
 Description | The players should be able to control the game easily.
 Rationale | The game should be easy and responsive to play.
-Fit Criterion | The players should be able to easily control the game after a short tutorial.
+Fit Criterion | The players should be able to easily grasp the controls of the game after a short tutorial.
 Satisfaction: 4 Dissatisfaction: 3 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
 
@@ -998,9 +933,9 @@ ID: 11-2 | Type: Non-functional (Usability and Humanity)
 |-----|-----|
 PUC: 9 | Originator: David Hobson
 Description | The players can change audio settings.
-Rationale | The players should be able to switch to most comfortable audio settings.
-Fit Criterion | The players can change the volume of audio during gaming.
-Satisfaction: 3 Dissatisfaction: 3 | Priority: Medium
+Rationale | The players should be able to switch to the most comfortable audio settings.
+Fit Criterion | The players can change the volume of the game from the menu.
+Satisfaction: 3 Dissatisfaction: 3 | Priority: Low
 Conflicts: N/A | Supporting Material: N/A
 
 ID: 11-3 | Type: Non-functional (Usability and Humanity)
@@ -1015,7 +950,7 @@ Conflicts: N/A | Supporting Material: N/A
 ID: 11-4 | Type: Non-functional (Usability and Humanity)
 |-----|-----|
 PUC: N/A | Originator: Karnvir Bining
-Description | The players should be able to customize controls.
+Description | The players should be able to customize their controls.
 Rationale | Different players have different preference for keybindings. 
 Fit Criterion | The players can customize their controls.
 Satisfaction: 2 Dissatisfaction: 1 | Priority: Low
@@ -1026,9 +961,9 @@ ID: 11-5 | Type: Non-functional (Usability and Humanity)
 |-----|-----|
 PUC: 17 | Originator: Karnvir Bining
 Description | The players should be able to change the difficulty of the game. 
-Rationale | The players can enjoy the game easily if they do not want too much challenges.
+Rationale | The players can enjoy the game according to their skill and ability.
 Fit Criterion | The players can change the difficulty at the start of each level.
-Satisfaction: 2 Dissatisfaction: 1 | Priority: Medium
+Satisfaction: 2 Dissatisfaction: 1 | Priority: Low
 Conflicts: N/A | Supporting Material: N/A
 
 ### Learning Requirements
@@ -1037,8 +972,8 @@ ID: 11-6 | Type: Non-functional (Usability and Humanity)
 |-----|-----|
 PUC: 1-33 | Originator: David Hobson
 Description | The game should be attractive to gamers of all skill levels.
-Rationale | In order to satisfy the most customers, the game should be fun enough for all players.
-Fit Criterion | Inexperienced gamers will be able to familiar with the game after a short tutorial.
+Rationale | In order to satisfy the most customers, the game should be fun for players of all skills.
+Fit Criterion | Inexperienced players will be able to understand the game after a short tutorial.
 Satisfaction: 2 Dissatisfaction: 1 | Priority: Medium
 Conflicts: N/A | Supporting Material: N/A
 
@@ -1049,8 +984,17 @@ ID: 11-7 | Type: Non-functional (Usability and Humanity)
 PUC: N/A | Originator Connor Simpson
 Description | The game will use English as the main language.
 Rationale | The user should be able to understand everything in the game with only an understanding of English.
-Fit Criterion | Player should be able to read and understand the game without training.
+Fit Criterion | Player should be able to read and understand the game with a knowledge of the English language.
 Satisfaction: 4 Dissatisfaction: 4 | Priority: High 
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 11-8 | Type: Non-functional (Usability and Humanity)
+|-----|-----|
+PUC: N/A | Originator Connor Simpson
+Description | The game will use easily understood symbols and icons.
+Rationale | The user should be able to understand what a symbol means without outside references
+Fit Criterion | Player should be able to play the game without outside tools for information. 
+Satisfaction: 2 Dissatisfaction: 3 | Priority: Medium
 Conflicts: N/A | Supporting Material: N/A
 
 ### Accessibility Requirements
@@ -1063,7 +1007,7 @@ ID: 12-1 | Type: Non-functional (Performance)
 |-----|-----|
 PUC: 8 | Originator: Karnvir Bining
 Description | Defeated enemies should disapear after three (3) seconds.
-Rationale | Defeated characters should be removed to free up system resources and highlight threats still alive.
+Rationale | Defeated characters should be removed to free up system resources and highlight enemies still alive.
 Fit Criterion | When a character dies it is removed from the level.
 Satisfaction: 4 Dissatisfaction: 4 | Priority: High 
 Conflicts: N/A | Supporting Material: N/A
@@ -1093,7 +1037,7 @@ Conflicts: N/A | Supporting Material: N/A
 ID: 12-4 | Type: Non-functional (Performance)
 |-----|-----|
 PUC: N/A | Originator: David Hobson
-Description | The game must be completely playable
+Description | The game must be completely playable.
 Rationale | The players will have a complete gameplay experience and the game should not crash during playing the game.
 Fit Criterion | The players will not experience unnecessary pauses or crashes during the game.
 Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
@@ -1106,7 +1050,7 @@ ID: 12-5 | Type: Non-functional (Performance)
 PUC: N/A | Originator Connor Simpson
 Description | The game must not crash even if the players presses the wrong key.
 Rationale | The players might accidently press the wrong key during the game. The wrong key might lead to an incorrect action but the game must not crash.
-Fit Criterion | The game will respond to every players’ input.
+Fit Criterion | The game will respond to every players’ input without critical error.
 Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
 Conflicts: N/A | Supporting Material: N/A
 
@@ -1123,13 +1067,11 @@ This product does not include any scalability and extensibility requirements.
 ID: 12-6 | Type: Non-functional (Performance)
 |-----|-----|
 PUC: N/A | Originator: Zuodong Xie
-Description | The game must have at least 10 minutes of gameplay
-Rationale | The initial version of the game must be able to be played for a minimum of ten minutes.
-Fit Criterion | The player will be able to explore the whole map, solve the puzzle and fight the boss.
-Satisfaction: 3 Dissatisfaction: 5 | Priority: High 
+Description | The game must have at least 15 minutes of gameplay
+Rationale | The initial version of the game must be able to be played for a minimum of fifteen minutes.
+Fit Criterion | The players will be able to explore each level, solve the puzzles and fight a boss.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: Very High 
 Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
-
-
 
 ## Operational and Environmental Requirements
 ### Release Requirements
@@ -1138,21 +1080,20 @@ ID: 13-1 | Type: Non-Functional (Operational and Environmental)
 |-----|-----|
 PUC: N/A | Originator: Zuodong Xie
 Description | The game will be released to demonstrate the game to the stakeholders
-Rationale | The goal of the game is to present a ten-minute demonstration to the professor and teaching assistant.
-Fit Criterion | The game will feature a minimum of ten minutes of gameplay time.
-Satisfaction: 5 Dissatisfaction: 5 | Priority: High 
+Rationale | The goal of the game is to present a fifteen-minute demonstration to the professor and teaching assistant.
+Fit Criterion | The game will feature a minimum of fifteen minutes of gameplay time.
+Satisfaction: 5 Dissatisfaction: 5 | Priority: Very High 
 Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
-
 
 ### Expected Physical Environment
 
 ID: 13-2 | Type: Non-functional (Operational and Environmental)
 |-----|-----|
 PUC: N/A | Originator: Zhenjiang Yang
-Description: | The game should be able to run on Windows and Mac OS computer
-Rationale | The game must be able to be ran and tested by others
+Description: | The game should be able to run on Windows and Mac OS computer.
+Rationale | The game must be able to be ran and tested by others.
 Fit Criterion | Players should be able to run this game after installing the game.
-Satisfaction: 5 Dissatisfaction: 5 | Priority High
+Satisfaction: 5 Dissatisfaction: 5 | Priority Very High
 Conflicts: N/A | Supporting Material: *The Aluben Mission* High Concept Document
 
 
@@ -1175,10 +1116,10 @@ The game has no security requirements.
 ID: 16-1 | Type: Non-Functional (Cultural)
 |-----|-----|
 PUC: N/A | Originator: Zuodong Xie
-Description | The game shall not deliver any offense to any religious or ethnic group
+Description | The game shall not deliver any offense to any religious or ethnic group.
 Rationale | Insulting any religious or ethnic group causes conflicts and limits the potential user base.
-Fit Criterion | The game will not deliver any offense to any religious or ethnic group
-Satisfaction: 2 Dissatisfaction: 5 | Priority: High
+Fit Criterion | The game will not deliver any offense to any religious or ethnic group.
+Satisfaction: 3 Dissatisfaction: 5 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
 
 ID: 16-2 | Type: Non-Functional (Cultural)
@@ -1214,9 +1155,9 @@ Conflicts: N/A | Supporting Material: N/A
 | ID: 17-3 | Type: Non-Functional (Legal) |
 |-----|-----|
 PUC: N/A | Originator: Zuodong Xie
-Description | The game shall adhere to all terms and conditions of the Creative Commons license.
-Rationale | The product must follow Creative Commons terms.
-Fit Criterion | The product will follow Creative Commons terms.
+Description | The game shall adhere to all terms and conditions of the license for borrowed assets.
+Rationale | Public assets can have various requirements to use them in projects.
+Fit Criterion | The product will follow all the terms such as disclosure and referencing.
 Satisfaction: 3 Dissatisfaction: 5 | Priority: Very High
 Conflicts: N/A | Supporting Material: N/A
 
@@ -1228,7 +1169,7 @@ PUC: N/A | Originator: Zuodong Xie
 Description | The game shall adhere to standards set by the professor.
 Rationale | The professor has expected standards of the developed game.
 Fit Criterion | The game will follow standards set by the professor and the teaching assistant.
-Satisfaction: 3 Dissatisfaction: 3 | Priority: High
+Satisfaction: 3 Dissatisfaction: 5 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
 
 ## Project Schedule
