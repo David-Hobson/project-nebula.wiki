@@ -1207,8 +1207,8 @@ Demo (Rev 1) | TBD | Final Demonstration of the game
 ## Risks
 
 * Imbalance of puzzle design. We may not have enough time to balance two players’ experience during designing puzzles.
-* Low quality or loss of art stuff. All the team members are not good at art.
-* Inappropriate audio for the game. It is possible that we cannot find appropriate audio because of copyright.
+* Focus on graphics and art style will not be primary, therefore some art may be displeasing to the eye.
+* Inappropriate audio for the game, it is possible that we cannot find appropriate audio because of copyright or licensing requirements.
 
 
 
