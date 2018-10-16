@@ -127,11 +127,10 @@ Allowing the players to divide themselves into to their own tasks to complete a 
 #### Portal 2
 Players will move on their own and will need to work together in order to solve puzzles and complete challenges.
 
-
 ### Context of the Work
-- Motivating factors to keep in mind during development 
-- What is expected of you, this game, etc.?
-
+- The final product can be used in a portfolio for employment.
+- The game can continued to be developed into a commercially viable product.
+- The expectation is to develop a game that shows off the fundamental design philosophy that the student developers have learnt throughout their undergraduate career.
 
 ## The Scope of the Product
 
