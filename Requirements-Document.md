@@ -1,38 +1,49 @@
-# Requirements Document (Rev \#)
+# Requirements Document (Rev 0)
 
 Prepared by: Team Nebula
 
-David Hobson - 001412317 \#
+David Hobson - 001412317
 
-Zuodong Xie  - 001414623 \#
+Zuodong Xie  - 001414623
 
-Zhenjiang Yang  - 001431873 \#
+Zhenjiang Yang  - 001431873
 
-Connor Simpson - 001328612 \#
+Connor Simpson - 001328612
 
-Karnvir Bining - 001422852 \#
+Karnvir Bining - 001422852
 
 **Instructor**: Dr. Jacques Carette
 
 **Course**: Software Engineering 4GP6
 
-**Date**: DD-MM-YYYY
+**Date**: 16-10-2018
 
 ## The Purpose of the Project
 
 ### Background
 
-- Why are you making this game?
+The Aluben Mission is a capstone project that is currently in development by Team Nebula. Team Nebula consists of five undergraduate students who are enrolled in the Software Engineering (Game Design) program at McMaster University. This project is mandatory for graduation in the program and is designed to give students the chance to apply their technical knowledge into a fully functional video game.
 
 ### Goals
 
-- What do you want to get out of this? What do you want your audience to get out of this? etc.
-
+The overall goal of this project is to enhance the skills of the student developers and demonstrate their software engineering expertise by creating a video game. Players of The Aluben Mission should find excitement and challenge when playing the game, while also improving their teamwork and communication skills through the co-operation experience. As the audience watches, they should feel enticed to play the game and carve out a story of their own.
 
 ## Stakeholders
 
-- Players, Dev Team, Instructor, Judges, etc.
-- What is their stake in this?
+### Dr. Jacques Carette, McMaster University
+Professor for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. Dr. Carette will be the main administrator for the project course and final grades. Requirements specifically delivered by him must be accomodated. 
+
+### Sasha Sorraine, McMaster University
+Teaching Assistant for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. While working under Dr. Carette, Sorraine will assist with the course project and provide feedback through grading various milestones that are submitted by the student developers. 
+
+### Team Nebula, McMaster University
+The developers and creators of The Aluben Mission, this team consists of five people enrolled in the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. The five members are Karnvir Bining, Connor Simpson, Zuodong Xie, Zhenjiang Yang, and David Hobson. These student developers will be creating all the content for the game, as well as presenting the game ideas to a panel of judges.
+
+### Playtesters
+People with various video game skills and experience that will be selected to give the student developers feedback when playing the game. Participants will fill out various surveys in order to give metrics to the student developers.
+
+### Judges Panel
+The judges will be the ones critiquing the final product at the end of the course. These judges come from various backgrounds in the gaming industry and will offer critical feedback from the perspective of the industry.
 
 
 ## Mandated Constraints
@@ -41,24 +52,27 @@ Karnvir Bining - 001422852 \#
 
 ### Solution Constraints
 
-- Game engine, etc.
+The game must be developed using the Unity game engine and the final product must be able to run on a computer.
 
 ### Implementation Environment of the Current System
 
-- OS, input, etc. constraints
+The game must run on either a Windows, macOS, or Linux operating system to ensure accessibility to the game. The primary control input will be done using a PlayStation 4 Dualshock 4 Controller.
 
 ### Partner or Collaborative Applications
 
-- Constraints imposed by third party Applications you are using
+Any constraints that are imposed by the Unity game engine or Unity Team must be accomodated. For the development of The Aluben Mission, the Unity Personal Subscription tier will be used and all constraints under this subscription model must be met.
 
 ### Off-the-Shelf Software
 
-- Third party Software Applications you must use
+There are no off-the-shelf solutions that must be used, other than the Unity game engine for development.
 
 ### Schedule Constraints
 
+The game must be completed by the end of the McMaster 2019 Winter Term. Furthermore, there must be at least fifteen minutes of gameplay for it to be considered finished.
+
 ### Budget Constraints
 
+There are no budget constraints for the project.
 
 ## Naming Conventions and Terminology
 - Abbreviations and specific (game/dev-related) terminology
