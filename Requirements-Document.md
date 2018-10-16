@@ -109,11 +109,11 @@ Unity has support for DualShock 4 controllers and Xbox One Controllers, these ca
 
 ### Assumptions
 
-Two player input will be achieved by having two controllers connected to the computer that the game is running on.
-The controllers used will be DualShock 4 controllers.
-The Aluben Mission will not be commercially released.
-Models and assets may not be original.
-There will be a minimum of 15 minutes of gameplay in the final product.
+- Two player input will be achieved by having two controllers connected to the computer that the game is running on.
+- The controllers used will be DualShock 4 controllers.
+- The Aluben Mission will not be commercially released.
+- Models and assets may not be original.
+- There will be a minimum of 15 minutes of gameplay in the final product.
 
 ## The Scope of the Work
 
