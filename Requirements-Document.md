@@ -844,9 +844,9 @@ Fit Criterion|	The system pauses all running tasks when the player inputs a paus
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
 Conflict: N/A|	Supporting Material: N/A
 
-## Core Mechanics
+### Core Mechanics
 The following functional requirements relate to core mechanics of The Aluben Mission; 
-F-1 - F-11, 
+F-1 to F-11,
 F-13 to F-15,
 F-19,
 F-23 to F-28,
@@ -856,7 +856,7 @@ F-35,
 F-38,
 F-43 to F-44
 
-## Menu amnd other Systems
+### Menu and other Systems
 The following functional requirements are focussed on menus and other systems within The Aluben Mission;
 F-1 to F-7,
 F-18 to F-21,
