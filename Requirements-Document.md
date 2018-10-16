@@ -176,8 +176,229 @@ Players will move on their own and will need to work together in order to solve 
 
 
 ### Individual Product Use Cases
-- Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
+PUC NO. 1 | Event: Start a New Game
+|-----|-----|
+Trigger | Either player chooses the “New Game” option from the title screen.
+Preconditions | Players are not currently in an active game session.
+Procedure | 1. Load opening level <br> 2. Play the opening cutscene
+Outcome | The Player(s) are now in the game world as the player character(s).
 
+PUC NO. 2|Event: Exit In-Game World
+|-----|-----|
+Trigger	| Player that paused selects “Quit Game” from the pause menu.
+Preconditions | The players have the pause menu open.
+Procedure | 1.	Display message “All level progress will be lost, would you like to continue Y/N?” <br> 2.	Make player confirm this is their desired action <br> 3.	Return player(s) to the title screen
+Outcome	| The player(s) are returned to the title screen.
+
+PUC NO. 3 | Event: Exit Game
+|-----|-----|
+Trigger	| Either player selects “Exit Game” from the title menu. 
+Preconditions |	Player(s) are on the title menu screen. 
+Procedure |	1.	Display Message “Are you sure you want to quit application Y/N?” <br> 2. Make player confirm this is their desired action <br> 3.	Exit Application
+Outcome	| The application closes.
+
+PUC NO. 4 | Event: Movement In-Game
+|-----|-----|
+Trigger	| The players input a directional input.
+Preconditions | Players are in the game world; Players are in control of their character 
+Procedure | 1.	Get direction of movement <br> 2.	Increase speed in the direction the player wants to move <br> 3.	Move the player character until no direction is given
+Outcome	| The player character is moved in the direction inputted until no further directions are given. 
+
+PUC NO. 5 | Event: Firing Weapons
+|-----|-----|
+Trigger |	Players input weapon fire command.
+Preconditions |	Players are in a world level in the game world; Players are in control of their character 
+Procedure |	1.	Get direction of aim <br>2.	Fire projectile in direction of aim <br> 3.	Continuously fire until key input is released or ammo count hits zero
+Outcome | Player(s) will fire continuously until command is released or ammo count is zero. 
+
+PUC NO. 6 |	Event: Upgrading Weapons
+|-----|-----|
+Trigger |	Player that entered the menu selects a weapon upgrade to purchase from base menu.
+Preconditions |	Players are in the game world at home base; Players are in control of their character.
+Procedure |	1.	Check that players have enough nebulite to purchase upgrade <br> 2.	Upgrade selected weapon if condition 1 is met <br> 3.	Display “Need more nebulite to purchase this upgrade”
+Outcome |	Selected upgrade is applied to weapon or “Need more nebulite to purchase this upgrade” is shown. 
+
+PUC NO. 7	| Event: Player Dies
+|-----|-----|
+Trigger |	Either Player(s) health reaches zero.
+Preconditions |	Players are in a world level in the game world; Players are in control of their character.
+Procedure |	1.	Determine that player HP has hit zero <br> 2.	Set count of nebulite back to zero and progress to zero <br> 3.	Display menu to choose “try again” or “world map” <br> 4.	If “try again” is selected, then reset level to initial conditions and send players to beginning <br> 5.	If “world map” is selected, then send players to world map menu
+Outcome |	Players have been sent to the start of the level or are now on the world map screen.
+
+PUC NO. 8 |	Event: Killing Enemy
+|-----|-----|
+Trigger |	Enemies HP hits zero.
+Preconditions |	Player is in the game world in a world level; Player is in control of their character.
+Procedure |	1.	Determine if the enemy drops any loot <br> 2.	Remove enemy character from screen.
+Outcome |	The enemy is defeated and removed from the screen, players gain the ability to pick up any loot the enemy drops. 
+
+PUC NO. 9 |	Event: Display Game Settings
+|-----|-----|
+Trigger |	Player that paused selects options from the title screen or pause menu.
+Preconditions |	Players are currently on the pause menu or on the title screen.
+Procedure |	1.	Determine and display current game settings
+Outcome | The current game settings are displayed the players.
+
+PUC NO. 10 | Event: Interacting with NPCs
+|-----|-----|
+Trigger	| Player is in range of NPC to interact and hits the key input.
+Preconditions |	Player is in the game world; Player has control of their character
+Procedure |	1.	Determine if player is close enough to interact with the NPC <br> 2.	Initiate conversation block with player and NPC <br> 3.	Close conversation once dialogue is complete
+Outcome | The player interacted with the NPC.
+
+PUC NO. 11	| Event: Moving between rooms in levels
+|-----|-----|
+Trigger |	Player moves past room boundary into new room. 
+Preconditions |	Players are in a world level in the game world; Players are in control of their characters.
+Procedure | 1.	Check that the new room is available <br> 2.	If available, load new room and display room name <br> 3.	If unavailable display message “Area currently locked”
+Outcome	| Player is in the new room or player is shown message “Area currently locked”.
+
+PUC NO. 12 | Event: Completing Level
+|-----|-----|
+Trigger | Players complete level requirements.
+Preconditions |	Players are in a world level in the game world; Players are in control of their characters.
+Procedure |	1.	Check that level requirements have been met. <br> 2.	Determine medal level and all items retrieved (nebulite, artifacts) <br> 3.	Display message “Level Complete”, Medal Level, and add items to stored inventory <br> 4.	Load world map
+Outcome | Player is shown the achieved medal level, all their in-level items are added to their stored inventory, and they are returned to the world map.
+
+PUC NO. 13	| Event: Collecting Artifacts
+|-----|-----|
+Trigger	| Player is in range to interact with artifact and hits key input.
+Preconditions | Players are in the game world in the final world level; Players have control of their characters.
+Procedure | 1.	Get player location and determine if player is in range of artifact <br> 2.	Add artifact to players in-level inventory, display message “Artifact retrieved”
+Outcome | Players have artifact in inventory and success message is displayed.
+
+PUC NO. 14	| Event: Collecting Loot and Nebulite
+|-----|-----|
+Trigger | Players move over nebulite or loot (HP packs, TBD).
+Preconditions |	Players are in the game world; Players are in control of their characters.
+Procedure |	1.	Get players position and confirm overlap with loot/nebulite <br> 2.	Increase count of nebulite in players’ in-level inventory <br> 3.	Alternatively increase players HP up to a max of 100%
+Outcome |	Players have nebulite added to in-level inventory or player’s HP is increased up to maximum 100%.
+
+PUC NO. 15	| Event: Pausing
+|-----|-----|
+Trigger | Player hits key input to pause game.
+Preconditions |	Players are in game world; Players are in control of their character.
+Procedure | 1.	Player hits key input <br> 2.	Game is state is frozen <br> 3.	Pause menu becomes available
+Outcome | Players are now in the pause menu and level is frozen until they leave.
+
+PUC NO. 16 | Event: Change Game Settings
+|-----|-----|
+Trigger	| Player that paused selects a game setting value and changes it.
+Preconditions | Players are viewing the game settings menu. 
+Procedure |	1.	Determine the new value of selected setting <br> 2.	Change setting to new value <br> 3.	Display new setting value
+Outcome	| The value of the selected game setting has been changed and displayed to players. 
+
+PUC NO. 17	| Event: Select Level 
+|-----|-----|
+Trigger | Player selects a level in the game world.
+Preconditions |	Players are on the world map
+Procedure |	1.	Determine which level is selected <br> 2.	Load selected level
+Outcome | Players are now in the selected level.
+
+PUC NO. 18 | Event: Exit In-level
+|-----|-----|
+Trigger	| Player selects “exit level” from pause menu.
+Preconditions | Players are in a world level in the game world; A player has the pause menu open.
+Procedure | 1.	Determine exit level is selected <br> 2.	Prompt player that paused to confirm that they would like to exit the level <br> 3.	Reset the level to initial conditions <br> 4.	Send player to world map
+Outcome	| Players are now on the world map screen.
+
+PUC NO. 19 | Event: Defeating Boss
+|-----|-----|
+Trigger | Boss’ HP hits zero.
+Preconditions |	Players are in a world level in the game world; Players are in control of their character.
+Procedure |	1.	Determine that the boss’ HP has hit zero <br> 2.	Display success message <br> 3.	Drop boss specific loot for the characters
+Outcome	| The players are shown a success message and can now retrieve the boss specific loot.
+
+PUC NO. 20 | Event: Solving Puzzle
+|-----|-----|
+Trigger	| Player completes puzzle.
+Preconditions |	Players are in a world level in the game world; Players are in control of their characters
+Procedure |	1.	Determine if puzzle conditions have been met <br> 2.	Unlock subsequent rooms or benefits <br> 3.	Audio and visual queue that puzzle is solved
+Outcome |	Player is notified that puzzle is solved and subsequent rooms are opened and benefits received.
+
+PUC NO. 21 | Event: Dodging
+|-----|-----|
+Trigger	| Player hits key input.
+Preconditions | Players are in game world; Players are in control of their characters. 
+Procedure |	1.	Player gains momentary invincibility frame <br> 2.	Dodge becomes unavailable for a set time
+Outcome | Player completes dodge move and gains invincibility frame, dodge is but on cooldown for set time.
+
+PUC NO. 22 | Event: Taking Damage
+|-----|-----|
+Trigger | Player is hit by enemy, boss or trap. 
+Preconditions | Players are in game world; Players are in control of characters.
+Procedure |	1.	Determine what damaged player (enemy collision, projectile or trap) <br> 2.	Subtract damage from player HP
+Outcome | Player’s HP has been reduced based on what damage was taken.
+
+PUC NO. 23	| Event: Healing HP
+|-----|-----|
+Trigger	| Player runs over health pack when HP is less than 100% or has weapon upgrade that heals upon damaging enemy and enemy is damaged.
+Preconditions |	Players are in the game world; Players are in control of character, *have healing weapon upgrade
+Procedure |	1.	Get player position and confirm contact with health pack <br> 2.	Check HP &lt; 100% <br> 3.	Increase HP by set amount <br> 4. *If weapon based healing, increase HP based on upgrade when weapon damages enemy
+Outcome | Player HP is increased up to maximum 100%.
+
+PUC NO. 24 | Event: Saving Game Data
+|-----|-----|
+Trigger | Player selects save option in menu.
+Preconditions |	Players are in game world not in a world level; World menu is available.
+Procedure |	1.	World menu is available <br> 2.	Save Game state
+Outcome | The game state is saved. 
+
+PUC NO. 25 | Event: Equipping Weapon
+|-----|-----|
+Trigger | Player chooses weapon from inventory to use.
+Preconditions |	Players are in game world at home base; Weapons inventory menu is open.
+Procedure |	1.	Determine selected weapon <br> 2.	Switch selected weapon with weapon in inventory
+Outcome | Player has newly selected weapon equipped. 
+
+PUC NO. 26	| Event: Loading a Saved Game
+|-----|-----|
+Trigger | Player selects load game option.
+Preconditions |	Players are on title screen.
+Procedure |	1.	Open previously saved files <br> 2.	Determine which file is selected and prompt player to confirm that they would like to load this file <br> 3.	Load selected game state
+Outcome | The players are now in game world of the selected saved game.
+
+PUC NO. 27	| Event: Using Map
+|-----|-----|
+Trigger | Player hits key input.
+Preconditions |	Players are in a world level in the game world; Players are in control of their characters.
+Procedure |	1.	Display world map <br> 2.	Keep world map open until player hits key input again
+Outcome | The world map is open to view until player hits key input to close.
+
+PUC NO. 28 | Event: Viewing Player Status
+|-----|-----|
+Trigger |	The player selects player status from the menu screen.
+Preconditions |	Players are in the game world; Players are in control of their characters; the menu is open.
+Procedure |	1.	Determine which player has selected status option <br> 2.	Display player health and weapon status
+Outcome |	Player status is displayed. 
+
+PUC NO. 29	| Event: Using Items
+|-----|-----|
+Trigger	|
+Preconditions |
+Procedure |
+Outcome |
+
+PUC NO. 30	| Event: View Action Log
+|-----|-----|
+Trigger	|
+Preconditions |
+Procedure |
+Outcome |
+
+PUC NO. 31 | Event: Unpausing the Game
+|-----|-----|
+Trigger	| The player selects the pause button.
+Preconditions |	The players are in the game world; The pause menu is open.
+Procedure |	1.	Resume real-time play <br> 2.	Disable un-pause option
+Outcome |	The game resumes play.
+
+PUC NO. 32	| Event: Controlling Cutscenes
+|-----|-----|
+Trigger | A player pauses during a cutscene.
+Preconditions |	A cutscene is currently playing. 
+Procedure |	1.	Display cutscene options <br> 2.	If the player skips scene, then end the cutscene, return control to player, and resume game where cutscene would have ended <br> 3.	If player selects to resume scene, then resume play
+Outcome | The cutscene is paused and then either skipped or resumed.
 
 ## Functional Requirements
 - Each requirement should have an ID, related PUC, Originator (who came up with it?), 
