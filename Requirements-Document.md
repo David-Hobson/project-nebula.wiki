@@ -22,22 +22,22 @@ Karnvir Bining - 001422852
 
 ### Background
 
-The Aluben Mission is a capstone project that is currently in development by Team Nebula. Team Nebula consists of five undergraduate students who are enrolled in the Software Engineering (Game Design) program at McMaster University. This project is mandatory for graduation in the program and is designed to give students the chance to apply their technical knowledge into a fully functional video game.
+*The Aluben Mission* is a capstone project that is currently in development by Team Nebula. Team Nebula consists of five undergraduate students who are enrolled in the Software Engineering (Game Design) program at McMaster University. This project is mandatory for graduation in the program and is designed to give students the chance to apply their technical knowledge into a fully functional video game.
 
 ### Goals
 
-The overall goal of this project is to enhance the skills of the student developers and demonstrate their software engineering expertise by creating a video game. Players of The Aluben Mission should find excitement and challenge when playing the game, while also improving their teamwork and communication skills through the co-operation experience. As the audience watches, they should feel enticed to play the game and carve out a story of their own.
+The overall goal of this project is to enhance the skills of the student developers and demonstrate their software engineering expertise by creating a video game. Players of *The Aluben Mission* should find excitement and challenge when playing the game, while also improving their teamwork and communication skills through the co-operation experience. As the audience watches, they should feel enticed to play the game and carve out a story of their own.
 
 ## Stakeholders
 
 ### Dr. Jacques Carette, McMaster University
-Professor for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. Dr. Carette will be the main administrator for the project course and final grades. Requirements specifically delivered by him must be accomodated. 
+Professor for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. Dr. Carette is the main administrator for the project course and final grades. Requirements specifically delivered by him must be accomodated. 
 
 ### Sasha Sorraine, McMaster University
-Teaching Assistant for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. While working under Dr. Carette, Sorraine will assist with the course project and provide feedback through grading various milestones that are submitted by the student developers. 
+Teaching Assistant for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. While working under Dr. Carette, Sorraine will assist students during the course project and provide feedback by grading various milestones that are submitted by the student developers. 
 
 ### Team Nebula, McMaster University
-The developers and creators of The Aluben Mission, this team consists of five people enrolled in the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. The five members are Karnvir Bining, Connor Simpson, Zuodong Xie, Zhenjiang Yang, and David Hobson. These student developers will be creating all the content for the game, as well as presenting the game ideas to a panel of judges.
+The developers and creators of *The Aluben Mission*, this team consists of five people enrolled in the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. The five members are Karnvir Bining, Connor Simpson, Zuodong Xie, Zhenjiang Yang, and David Hobson. These student developers will be creating all the content for the game, as well as presenting the game ideas to a panel of judges.
 
 ### Playtesters
 People with various video game skills and experience that will be selected to give the student developers feedback when playing the game. Participants will fill out various surveys in order to give metrics to the student developers.
@@ -48,7 +48,7 @@ The judges will be the ones critiquing the final product at the end of the cours
 
 ## Mandated Constraints
 
-- Constraints that are imposed on you by external forces (ex. Dr. Carette)
+All constraints mentioned by Dr. Carette must be accommodated and demonstrated in the final product of the game.
 
 ### Solution Constraints
 
