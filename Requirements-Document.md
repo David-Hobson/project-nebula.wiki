@@ -198,29 +198,108 @@ Description, Rationale, Fit Criterion, and Priority.
 
 
 ## Look and Feel Requirements
-- Requirements relating to feel, style, and theme. Should include ID, related PUC,
-Originator, Description, Rationale, Fit Criterion, and Priority.
-
 ### Appearance Requirements
 
+ID: 9-1 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: N/A | Originator: David Hobson
+Description | The game should follow industry standard for puzzle games
+Rationale | The player must feel easy to play and access the game
+Satisfaction: 4 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
+
+ID: 9-2 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: 18, 25 | Originator: Connor Simpson
+Description | All characters are cartoon style
+Rationale | Cartoon style is accepted by all ages
+Fit Criterion | Both character or NPC should be cartoon style.
+Satisfaction: 1 Dissatisfaction: 1 | Priority: Very Low
+Conflicts: N/A | Supporting Material: N/A
+
+
+ID: 9-3 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: 11,28,30 | Originator: Karnvir Bining
+Description | The environment of the whole game is space
+Rationale | The story of the game happens in space.
+Fit Criterion | All players shall notice special scenery that only existed in space, for example black hole.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
 ### Style Requirements
-- "Feel" / Theme related requirements
+ID: 9-4 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC:9,28,29 | Originator: Zuodong Xie
+Description | The UI must be simple and intuitive
+Rationale | The player should be able to understand the interface without further learning
+Fit Criterion | The players should be able to notice all information needed for battle just with a glance
+Satisfaction: 3 Dissatisfaction: 3 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
+
+ID: 9-5 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: 13,14 | Originator: Zhenjiang Yang
+Description | The game should have an adventure feel
+Rationale | The game world is set in space. Space is full of mystery. 
+Fit Criterion | The player can choose different road to trigger different story.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
 
 ### Requisite Assets 
-- List all required assets with rationale
+#### Audio
 
-#### Audio Requirements
+ID: 10-1 | Type: Non-Functiona
+|-----|-----|
+PUC: 1,8 | Originator: Zuodong Xie
+Asset Type: Background Music | Number Required: 2
+Description | The game must have audios playing in the background, one for the menu, and one for the battles.
+Rationale | The players want to feel the intensity of the game and the progress they are making in the game.
+Fit Criterion | When players browsing the menu, and exploring the maze.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
 
-| Asset Type | Number Required | Rationale |
-|------------|----------------:|-----------|
-| Background music | 7 | We have 6 levels with unique look and feel, plus our menu/pause screen, therefore we require at least 6 distinct pieces of background audio for the levels and one for the menu. |
+ID: 10-2 | Type: Non-Functional
+|-----|-----|
+PUC: 5 | Originator: Zuodong Xie
+Asset Type: Shooting Bullet Sound | Number Required: 1
+Description | The bullets must have a sound with it
+Rationale | The players want to know if they are shooting bullets or not.
+Fit Criterion | When players fire their weapon.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
 
-#### Visual Requirements(Models, Sprites, Menu icons, etc.)
-| ID: | Type: Non-Functional|
-|-----|---------------------|
-|PUC:1,9,18|Originator: Zuodong Xie|
+#### Visual (Models, Sprites, Menu icons, etc.)
 
+ID: 10-3 | Type: Non-Functional
+|-----|-----|
+PUC: 1,9,18 | Originator: Zuodong Xie
+Description | The game must be built by models.
+Rationale | The players want to know the environment of the game they are playing, they need to have a visualization of what the game looks like. 
+Fit Criterion | When players play the game
+Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
 
+ID: 10-4 | Type: Non-Functional
+|-----|-----|
+PUC: 9,28 | Originator: Zuodong Xie
+Description | The game must have menus
+Rationale | The players need to know where to start the game, where to pause, where to upgrade their items.
+Fit Criterion | When players start the game
+Satisfaction: 4 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 10-5 | Type: Non-Functional
+|-----|-----|
+PUC: 18,25 | Originator: Zuodong Xie
+Description | The game must have characters (sprites).
+Rationale | The players want to know what their characters look like.
+Fit Criterion | Players can see their character while playing the game.
+Satisfaction: 4 Dissatisfaction: 3 | Priority: Very High
+Conflicts: N/A | Supporting Material: N/A
 ## Usability and Humanity Requirements
 
 ### Ease of Use Requirements
