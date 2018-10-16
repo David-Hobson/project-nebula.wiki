@@ -39,8 +39,11 @@ Teaching Assistant for the Software Engineering (Game Design) Capstone Project: 
 ### Team Nebula, McMaster University
 The developers and creators of *The Aluben Mission*, this team consists of five people enrolled in the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. The five members are Karnvir Bining, Connor Simpson, Zuodong Xie, Zhenjiang Yang, and David Hobson. These student developers will be creating all the content for the game, as well as presenting the game ideas to a panel of judges.
 
-### Playtesters
+### Playtesters (General)
 People with various video game skills and experience that will be selected to give the student developers feedback when playing the game. Participants will fill out various surveys in order to give metrics to the student developers.
+
+### Playtesters (Target Demographic)
+People that are familiar with console gaming and understand the controls that are associated with a top down shooter such as Enter the Gungeon. Most of these people will be around the age of 18 - 30 and have also played other co-op games such as Lovers in a Dangerous Spacetime, Overcooked, and Portal 2.
 
 ### Judges Panel
 The judges will be the ones critiquing the final product at the end of the course. These judges come from various backgrounds in the gaming industry and will offer critical feedback from the perspective of the industry.
