@@ -149,7 +149,9 @@ Players will move on their own and will need to work together in order to solve 
 ## The Scope of the Product
 
 ### Product Boundary
-- Project boundaries identify what should be included in the project as well as what should not be included. 
+- The final version will be a single world with 3 levels and a final challenge. Another world may be added later if there is time to spare. 
+- The product will not be commercially viable and therefore does not require it to be compatible with many systems.
+- It will only include the main story mode, no extra game modes  
 
 ### Product Use Case (PUC) Table
 | PUC | PUC Name | Actor(s) | Input/Output |
@@ -171,22 +173,22 @@ Players will move on their own and will need to work together in order to solve 
 15 | Pausing | Player1 or Player2 | Key input(IN), Pause menu(OUT)
 16 | Changing the Game Settings | Player1 or Player2 | Key input(IN), success Boolean(OUT), current game settings(OUT)
 17 | Selecting level | Player1 | Key input(IN), level conditions(OUT)
-18 | Choosing character | Player1 and Player2 | Key input(IN), 
+18 | Exit In-level | Player1 and Player2 | Key input(IN), World Map Menu(OUT)
 19 | Defeating boss | Player1 or Player2 | Success message(OUT), success Boolean(OUT)
 20 | Solving puzzle | Player1 or Player2 | Success message(OUT), success Boolean(OUT)
 21 | Dodging | Player1 and Player2 | Key input(IN), 2D position vector(OUT)
 22 | Taking damage | Player1 or Player2 | 2D position vector(IN), success
 23 | Healing HP | Player1 or Player2 | 2D position vector(IN), Success Boolean(OUT)
 24 | Saving Game Data | Player1 or Player2 | Key input(IN), success Boolean(OUT)
-25 | Adding Player 2 | Player2 | Key input(IN), success message(OUT)
-26 | Equipping Weapon | Player1 and Player2 | Key input(IN), success message(OUT)
-27 | Loading a Saved Game | Player1 | Key input(IN), saved game conditions(OUT)
-28 | Using Map | Player1 or Player2 | Key input(IN), World map(OUT)
-29 | Viewing Player Status | Player1 or Player2 | Key input(IN), Player status(OUT)
-30 | Using Items | Player1 or Player2 | Key input(IN), success Boolean(OUT)
-31 | Viewing Action Log | Player1 or Player2 | Key input(IN), action log(OUT)
-32 | Unpausing the Game | Player1 or Player2 | Key input(IN)
-33 | Controlling Cutscenes | Player1 or Player2 | Key input(IN)
+25 | Equipping Weapon | Player1 and Player2 | Key input(IN), success message(OUT)
+26 | Loading a Saved Game | Player1 | Key input(IN), saved game conditions(OUT)
+27 | Using Map | Player1 or Player2 | Key input(IN), World map(OUT)
+28 | Viewing Player Status | Player1 or Player2 | Key input(IN), Player status(OUT)
+29 | Using Items | Player1 or Player2 | Key input(IN), success Boolean(OUT)
+30 | Viewing Action Log | Player1 or Player2 | Key input(IN), action log(OUT)
+31 | Unpausing the Game | Player1 or Player2 | Key input(IN)
+32 | Controlling Cutscenes | Player1 or Player2 | Key input(IN)
+33 | Viewing Inventory | Player1 or Player2 | Key input(IN), Player Inventory(OUT)
 
 
 ### Individual Product Use Cases
@@ -388,17 +390,17 @@ Outcome |	Player status is displayed.
 
 PUC NO. 29	| Event: Using Items
 |-----|-----|
-Trigger	|
-Preconditions |
-Procedure |
-Outcome |
+Trigger	| Either players uses key input to activate item in inventory. 
+Preconditions | Players in a world level in the game world; Players are in control of their characters.
+Procedure |1.	Determine which item is selected in the inventory <br> 2.	Activate item effect <br> 3.	Decrease item count by 1 from player’s inventory or remove item from inventory if item count = 0
+Outcome | Item has been used by player and item count has been reduced by 1 or item has been removed from inventory if item count = 0.
 
 PUC NO. 30	| Event: View Action Log
 |-----|-----|
-Trigger	|
-Preconditions |
-Procedure |
-Outcome |
+Trigger	| Either player hits key input for the action log. 
+Preconditions | Players in the game world; Players are in control of their characters.
+Procedure | 1.	Track missions throughout the game and their completion <br> 2.	Display missions that need to be completed <br> 3. Keep menu open until player decides to close it
+Outcome | The players can see missions that need to be completed until they choose to close the action log.
 
 PUC NO. 31 | Event: Unpausing the Game
 |-----|-----|
@@ -413,6 +415,14 @@ Trigger | A player pauses during a cutscene.
 Preconditions |	A cutscene is currently playing. 
 Procedure |	1.	Display cutscene options <br> 2.	If the player skips scene, then end the cutscene, return control to player, and resume game where cutscene would have ended <br> 3.	If player selects to resume scene, then resume play
 Outcome | The cutscene is paused and then either skipped or resumed.
+
+PUC NO. 33	| Event: Viewing Inventory
+|-----|-----|
+Trigger | Either player opens the inventory.
+Preconditions |	Players are in the game world; Players are in control of their character.
+Procedure | 1.	Determine what items are in the inventory <br> 2. Display items in inventory with a short description and a count of the item
+Outcome | Inventory is open and items with their counts and descriptions can be seen and selected.
+
 
 ## Functional Requirements
 ID: 9-1 | Type: Functional
