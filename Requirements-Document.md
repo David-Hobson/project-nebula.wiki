@@ -1231,23 +1231,23 @@ The game will not require training to use as the game will utilize the same devi
 The game will only require ten minutes of meaningful gameplay for demonstration resulting in some of the components not being completed. 
 
 Known components that might not be fully developed include:
-* Power up pickups ()
-* Matching quality of art assets ()
-* Personalization of controller button layout ()
-* Customizable individual player mission loadout ()
-* Bonus Challenges ()
-* Audio and video setting customization ()
+
+* Personalization of controller button layout (11-3)
+* Player Inventory (F-12)
+* Enemy loot (F-16)
+* Dodging button (F-32)
+* Audio and video setting customization (11-4)
+* Action Log (F-42)
 
 Known components that might not be developed at all include:
-* Adjustable difficulty scaling ()
-* Interaction with non plot related objects ()
-* Respawn the player upon death ()
-* Game assets past Level X 
-* Story assets past Level X 
+
+* Adjustable difficulty scaling (11-5)
+* Cutscene Control (F-45, F-46)
+* Interaction with non plot related objects
+* Game assets past Level 4
+* Story assets past Level 4
 * Story components not connected to main plot ie. side quests or secrets
-* Saving and loading the game ()
-* Different camera modes ()
+* Saving and loading the game (F-34, F-36, F-37)
 
 ## Ideas for Solutions
 * Rooms can be created as tiles and reused.
-* 3dsMax can be used to create the NPCs.
