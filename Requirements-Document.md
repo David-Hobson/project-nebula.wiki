@@ -401,8 +401,420 @@ Procedure |	1.	Display cutscene options <br> 2.	If the player skips scene, then 
 Outcome | The cutscene is paused and then either skipped or resumed.
 
 ## Functional Requirements
-- Each requirement should have an ID, related PUC, Originator (who came up with it?), 
-Description, Rationale, Fit Criterion, and Priority.
+ID: 9-1 | Type: Functional
+| ------ | ----- |
+PUC: 1 |Originator: Karnvir Bining(October 15, 2018)
+Description |	The Players must be able to start a new game.
+Rationale |	If the players cannot start a new game, they cannot enter the game world. 
+Fit Criterion |	A new game option is available on the title screen and a new game is started when it is selected. 
+Satisfaction: 5	Dissatisfaction: 5 |	Priority: Very High
+Conflict: N/A	| Supporting Material: N/A
+
+ID: 9-2 | Type: Functional
+| ------ | ----- |
+PUC: 1 |	Originator: Karnvir Bining(October 15, 2018)
+Description| The system must know the initial game conditions.
+Rationale|	The system must start the players from the beginning when a new game is selected.
+Fit Criterion|	When new game is selected from the title menu, the system will determine the initial conditions; setting the default weapons, setting nebulite score to 0, setting game progress as 0. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-3 |	Type: Functional
+| ------ | ----- |
+PUC: 2|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players must be able to exit the in-game world and enter the title screen.
+Rationale|	Players should be able to quit their current session and start another or reload a previously saved game state.
+Fit Criterion|	If the players are in the pause menu, the exit game option should be available. When selected, the players should be prompted to confirm their selection, upon confirmation of exit the players will be returned to the title screen. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-4	| Type: Functional
+| ------ | ----- |
+PUC: 2|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must confirm that players would like to exit game session. 
+Rationale|	The system should always check when a game session is being exited as to avoid loss of save data and current progress.
+Fit Criterion|	The system will prompt players to confirm their decision whenever exit game is selected from the pause menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-5|	Type: Functional
+| ------ | ----- |
+PUC: 2|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must return the game state to the title screen.
+Rationale|	The game state should return to the idle title screen state when exit game is selected.
+Fit Criterion|	When exit game is selected from the pause menu and confirmed by players, the system must return the game state to that of the title screen.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-6|	Type: Functional
+| ------ | ----- |
+PUC: 3|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players must be able to exit the application from title menu. 
+Rationale|	Players must be able to quit the game at their leisure.
+Fit Criterion|	The quit game option will be available on the title screen, allowing players to return to their desktop and closing the application.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-7	| Type: Functional
+| ------ | ----- |
+PUC: 3 | Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must be able to shut down the game and return players to the desktop.
+Rationale|	Players must be able to quit the game at their leisure.
+Fit Criterion|	When the quit game button is selected from the title screen, it will close the application, cleaning up any memory and assets that it needs to and return the players to the desktop
+Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-8|	Type: Functional
+| ------ | ----- |
+PUC: 4|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players must be able to move their characters. 
+Rationale|	If players cannot move their characters, then they cannot explore the game world and play the game.
+Fit Criterion|	The players will be able to input a movement via controller and the in-game character will respond to the input. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-9|	Type: Functional
+| ------ | ----- |
+PUC: 5|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players must be able fire projectiles. 
+Rationale|	Players need a way to damage enemies and bosses.
+Fit Criterion|	Players will be able to hit a key input and fire a projectile in the direction they are aiming with a directional input. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-10|	Type: Functional
+| ------ | ----- |
+PUC: 5, 8, 10, 22|	Originator: Karnvir Bining(October 15, 2018)
+Description|	System must recognize projectile collision with enemies, NPCs or players.
+Rationale|	The system needs to verify that a collision has happened and must apply damage as needed.
+Fit Criterion|	The system will detect projectile collision with various objects; Enemies: apply damage based on requirement 9-11. Player: apply damage based on requirement 9-11 .NPC: ignore collision apply no damage.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-11|	Type: Functional
+| ------ | ----- |
+PUC: 5|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must track where projectiles originate.
+Rationale|	The system must only apply damage when an enemy projectile collides with a player and vice versa.
+Fit Criterion|	The system will track whether a projectile originated from a player or an enemy.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-12|	Type: Functional
+| ------ | ----- |
+PUC: 5|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must track where projectiles originate.
+Rationale|	The system must only apply damage when an enemy projectile collides with a player and vice versa.
+Fit Criterion|	The system will track whether a projectile originated from a player or an enemy.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-13|	Type: Functional
+| ------ | ----- |
+PUC: 7, 22|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must recognize when a player dies.
+Rationale|	When a player’s HP hits zero the system must recognize the player has died.
+Fit Criterion|	The system will track each players HP and determine when it hits zero. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-14|	Type: Functional
+| ------ | ----- |
+PUC: 7|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must determine the respawn point of a player and their status.
+Rationale|	After a  player’s death they must respawn with their start of level status.
+Fit Criterion|	The system will track whether a player has died, after either player has, they will respawn at the beginning of the level with their initial level conditions.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-15|	Type: Functional
+| ------ | ----- |
+PUC: 8|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must be able to recognize when an enemy has been defeated.
+Rationale|	Enemies should be removed when they are defeated.
+Fit Criterion|	Enemy HP is tracked and when enough damage is dealt, the respective enemy is de-spawned.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-16|	Type: Functional
+| ------ | ----- |
+PUC: 8, 19, 14|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must determine what items are dropped when an enemy is defeated.
+Rationale|	Player’s should randomly receive loot drops from enemies to add more meaning to defeating them, along with set loot from bosses. 
+Fit Criterion|	The system will randomly drop loot items when enemies are defeated or will drop enemy specific loot when determined (Bosses).
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-17|	Type: Functional
+| ------ | ----- |
+PUC: 6, 14, 25|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can upgrade their weapons using nebulite.
+Rationale|	Players need to be able to spend their in-game currency (nebulite) and require stronger weapons to keep up with the game’s difficulty curve.
+Fit Criterion|	Players will be able to upgrade and equip their weapons at home base, using acquired nebulite as currency. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-18|	Type: Functional
+| ------ | ----- |
+PUC: 6, 14, 25|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must recognize when a player has purchased and/or equipped a weapon upgrade.
+Rationale|	Purchased weapons should stay unlocked and equipped weapons should be equipped until switched out by either player.
+Fit Criterion|	The system will keep purchased weapons unlocked and will track the equipped weapon. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-19|	Type: Functional
+| ------ | ----- |
+PUC: 1, 2, 3, 6, 9, 10, 15, 16, 17, 18, 24, 25, 26, 27, 28, 30, 32|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players need to be able to close menus.
+Rationale|	All menus should be closed when a key input is hit. 
+Fit Criterion|	Menus will close when the respective menu button is hit again. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-20|	Type: Functional
+| ------ | ----- |
+PUC: 9, 16|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players should be able to access game settings.
+Rationale|	The players will want to change the game settings from time to time.
+Fit Criterion|	The game settings menu will be available for players to view and change, accessed via the pause menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-21|	Type: Functional
+| ------ | ----- |
+PUC: 9, 16|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must track and determine changes made by players.
+Rationale|	The system must make the changes made to the settings by the players.
+Fit Criterion|	The system will change settings according to what the players have input and then proceed to track and display the changes to the players.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-22|	Type: Functional
+| ------ | ----- |
+PUC: 10|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players will have the ability to interact with NPCs.
+Rationale|	Player-NPC interactions will lead to better world building.
+Fit Criterion|	NPCs will have set dialogue and interactions that players can discover. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-23|	Type: Functional
+| ------ | ----- |
+PUC: 12|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must determine when a level has been completed. 
+Rationale|	The players need to be able to exit the level with all attained items and progress. 
+Fit Criterion|	The system will determine when a level has been completed and send players to the appropriate post-level state.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-24|	Type: Functional
+| ------ | ----- |
+PUC: 14|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can collect nebulite as they proceed through levels.
+Rationale|	Players need to be able to collect  the in-game currency and need an incentive to explore.
+Fit Criterion|	Nebulite will spawn in level specific areas and as loot from enemies. This nebulite can be collected by either player.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-25|	Type: Functional
+| ------ | ----- |
+PUC: 14|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must track the nebulite collected by the players as they progress through a level and how much nebulite they have collected total at home base.
+Rationale|	Players need to know how much nebulite (Currency) they have accumulated as the game progresses to purchase upgrades.  When a player dies in level the nebulite that they have must be released back into the level. 
+Fit Criterion|	The system will track an in-level count of nebulite that can be added to the total accumulated nebulite once the level has been completed. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-26|	Type: Functional
+| ------ | ----- |
+PUC: 15|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can pause the game.
+Rationale|	Players need to be able to pause the game at their leisure if they want to take a break.
+Fit Criterion|	Either player can hit the pause button to pause the game. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-27|	Type: Functional
+PUC: 15|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must pause all running tasks.
+Rationale|	If the system cannot sleep all running tasks, then the game cannot be paused. 
+Fit Criterion|	Upon pause all game activity is paused aside from the pause menu options, until the pause button is hit again. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-28|	Type: Functional
+| ------ | ----- |
+PUC: 17|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players must be able to select levels from the world map.
+Rationale|	If players cannot select a level, they cannot progress through the game and find the artifacts.
+Fit Criterion|	Players will be able to select a level using a directional input from the world map menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-29|	Type: Functional
+| ------ | ----- |
+PUC: 1, 2, 3, 6, 9, 10, 15, 16, 17, 18, 24, 25, 26, 27, 28, 30, 32|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system can determine which player opened the menu.
+Rationale|	The system needs to be able to give control to the player that opened the menu. Special case being the title screen where both players have control.
+Fit Criterion|	The system will determine which player has opened the menu and will give that player control over the menu options. The title screen being a special case where both players have control. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-30|	Type: Functional
+| ------ | ----- |
+PUC: 18|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The players should be able to exit the current level and return to the world map menu.
+Rationale|	Players should be able to exit a level part way through and switch to another level if they so choose to. 
+Fit Criterion|	The players will be able to select the exit level option from the pause menu. When selected the system will reset the level to initial conditions and the players will be sent to the world map menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-31|	Type: Functional
+| ------ | ----- |
+PUC: 20|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must determine when a puzzle is solved.
+Rationale|	Level progression and completion cannot be achieved if the system does not recognize puzzle has been solved.
+Fit Criterion|	System will determine whenever a puzzle is solved and provide subsequent rewards.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-32|	Type: Functional
+| ------ | ----- |
+PUC: 21|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can go invulnerable for a moment dodging enemy attacks and traps.
+Rationale|	Players should have some flexibility to their battle mechanics and puzzle solving.
+Fit Criterion|	Players will have a dodge button that allows them to go invulnerable to enemy attacks and traps momentarily.
+Satisfaction: 3	Dissatisfaction: 4|	Priority: low
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-33|	Type: Functional
+| ------ | ----- |
+PUC: 22, 23|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system needs to track each player’s HP and increase it or decrease based on the given circumstances.
+Rationale|	System needs to properly apply health increases and decreases so that players are not cheated.
+Fit Criterion|	The system will track and display player HP, along with any increases or decreases of HP based on enemy attacks and HP pack retrievals.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-34|	Type: Functional
+| ------ | ----- |
+PUC: 24|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can save their game data.
+Rationale|	Players must be able to save their game data and the current game state.  
+Fit Criterion|	Either player can save the current game state via the pause menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-35|	Type: Functional
+| ------ | ----- |
+PUC: 24|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must record game conditions
+Rationale|	Players should be able to exit a level part way through and switch to another level if they so choose to. 
+Fit Criterion|	The players will be able to select the exit level option from the pause menu. When selected the system will reset the level to initial conditions and the players will be sent to the world map menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-36|	Type: Functional
+| ------ | ----- |
+PUC: 26|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players should be able to load a previously saved state.
+Rationale|	If players have previously saved data, they should be able to access and play that game.
+Fit Criterion|	The load game option will be available to players on the start menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+
+ID: 9-37|	Type: Functional
+| ------ | ----- |
+PUC: 26|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system will be able to pull saved state data and load it into the game world.
+Rationale|	When a saved game is selected, the players expect the game world to reflect the saved conditions.
+Fit Criterion|	When a saved game is selected, the system will determine the status, weapon upgrades, unlocked levels, retrieved artifacts, total nebulite count, and returns player to the save point.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-38|	Type: Functional
+| ------ | ----- |
+PUC: 27|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can traverse the worlds using the world map menu.
+Rationale|	Players need a way of navigating through and selecting worlds/levels to visit. 
+Fit Criterion|	The world map will be available for players to view and select unlocked worlds and levels. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-39|	Type: Functional
+| ------ | ----- |
+PUC: 27|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system will track unlocked worlds and levels on the world map.
+Rationale|	Players expect to see all unlocked worlds and levels when they open the world map menu.
+Fit Criterion|	The system will update the world map based on the player’s progression through the game worlds and levels.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-40|	Type: Functional
+| ------ | ----- |
+PUC: 28|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can view their status.
+Rationale|	Players will want to see their current character status throughout the game.
+Fit Criterion|	Players will be able to access their current status from the pause menu.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-41|	Type: Functional
+| ------ | ----- |
+PUC:  28|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system will track each player’s status.
+Rationale|	Players expect to see up to date stats when their status is selected from the pause menu.
+Fit Criterion|	The system will track and store the players’ status throughout the playthrough of the game in real-time.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-42|	Type: Functional
+| ------ | ----- |
+PUC:  30|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Players can view the action log.
+Rationale|	Players can view the action log if they need a reminder of what to do. 
+Fit Criterion|	The system will track major and minor missions that need to be completed and will display them to players when selected.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-43|	Type: Functional
+| ------ | ----- |
+PUC:  31|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The game un-pauses after it has been paused.
+Rationale|	Players need a way to continue the game after a pause.
+Fit Criterion|	Players can hit the pause button to un-pause the game.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-44|	Type: Functional
+| ------ | ----- |
+PUC:  31|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system un-pauses the game and resumes all tasks.
+Rationale|	If the system can’t resume all the tasks, then the game cannot continue.
+Fit Criterion|	When a player un-pauses the system resumes all tasks that were previously paused.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-45|	Type: Functional
+| ------ | ----- |
+PUC:  32|	Originator: Karnvir Bining(October 15, 2018)
+Description|	Player’s can pause during a cutscene and choose to skip or resume it.
+Rationale|	Players should have the ability to pause during a cutscene if they need a break. Alternatively, they should also be allowed to skip the cutscene entirely 
+Fit Criterion|	Players can choose to pause a cut scene. Once paused they can skip the cutscene or resume the cutscene. 
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: 9-46|	Type: Functional
+| ------ | ----- |
+PUC:  32|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system allows for pausing, skipping or resuming of a cutscene.
+Rationale|	The system needs to respond to the players choice to pause, skip or resume a cutscene.
+Fit Criterion|	The system pauses all running tasks when the player inputs a pause on a cutscene. The system can also un-pause the cutscene and resume tasks if the player selects resume. Finally, the system will end the playback and load the post cutscene game state if skip scene is selected.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
 
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
