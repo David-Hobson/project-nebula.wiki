@@ -1214,8 +1214,8 @@ Demo (Rev 1) | TBD | Final Demonstration of the game
 
 ## Costs
 
-Time - Project is planned to take 6 months to build. We need to finish a number of PUCs, amount of code, amount of drawing pictures and models, debug and test during the 6 months. April 2018 is the deadline of the game.
-Money - Money is not necessary in this game. We are using a free game engine - Unity, free asset modelling tool - 3dsMax to build our game. We may need to buy audio and art stuff if it is necessary.
+**Time** - Project is planned to take 6 months to build. We need to finish a number of PUCs, amount of code, amount of drawing pictures and models, debug and test during the 6 months. April 2018 is the deadline of the game. <br>
+**Money** - Money is not necessary in this game. We are using a free game engine - Unity, free asset modelling tool - 3dsMax to build our game. We may need to buy audio and art stuff if it is necessary.
 
 
 
