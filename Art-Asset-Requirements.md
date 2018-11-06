@@ -68,12 +68,12 @@ The following document will outline all the folders within the Art_Assets folder
 
 **Worlds** – Contains the concept images for the manually constructed levels in development.
 
-Asset Sources: 
-Unity in-built Assets
-https://deviantart.com
-https://opengameart.org
-https://pixabay.com
-http://freemusicarchive.org
+### Asset Sources: 
+Unity in-built Assets  
+[https://deviantart.com](https://deviantart.com)  
+[https://opengameart.org](https://opengameart.org)  
+[https://pixabay.com](https://pixabay.com)  
+[http://freemusicarchive.org](http://freemusicarchive.org)  
 
 ## Walkthrough Instructions
 
