@@ -73,3 +73,7 @@ https://opengameart.org
 https://pixabay.com
 http://freemusicarchive.org
 
+## Walkthrough Instructions
+
+A walkthrough demo of The Aluben Mission is available as well. If you move to the left of the level you will be given a walkthrough of some of the ‘Worlds’ levels and their assets in development along with the respective audio. The demo also provides the original gameplay shown in the sales pitch demo. The original gameplay now features audio and bullet sound effects along with a pause option.
+
