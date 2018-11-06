@@ -12,7 +12,9 @@ The following document will outline all the folders within the Art_Assets folder
 -  *Gems* – End of level medals. 
 
 **Background Image** – Contains the background images that will be used as a static image behind the levels within The Aluben Mission.  
+
 **Boss and Enemy** – Contains the enemy and boss assets for the worlds. 
+
 **Enemies** – Contains the enemy sprites that are currently implemented in game
 
 -  *Slime* – Contains sprites for slime enemies along with all frames(N, E, S, W) for animations.
