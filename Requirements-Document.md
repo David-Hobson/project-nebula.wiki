@@ -514,7 +514,7 @@ ID: F-10|	Type: Functional
 PUC: 5, 8, 10, 22|	Originator: Connor Simpson(October 15, 2018)
 Description|	System must recognize projectile collision with enemies, NPCs or players.
 Rationale|	The system needs to verify that a collision has happened and must apply damage as needed.
-Fit Criterion|	The system will detect projectile collision with various objects; Enemies: apply damage based on requirement 9-11. Player: apply damage based on requirement 9-11 .NPC: ignore collision apply no damage.
+Fit Criterion|	The system will detect projectile collision with various objects; Enemies: apply damage based on requirement 9-11. Player: apply damage based on requirement 9-11. NPC: ignore collision apply no damage.
 Satisfaction: 4	Dissatisfaction: 5|	Priority: High
 Conflict: N/A|	Supporting Material: N/A
 
@@ -530,9 +530,9 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-12|	Type: Functional
 | ------ | ----- |
 PUC: 33|	Originator: Karnvir Bining(October 15, 2018)
-Description|	The system must display the playerís inventory.
+Description|	The system must display the player's inventory.
 Rationale|	Players want to be able to see which items they have collected and can be used as they play the game.
-Fit Criterion|	The system will display items that the playerís have collected in the inventory with a short description and count of each item displayed as well. 
+Fit Criterion|	The system will display items that the player's have collected in the inventory with a short description and count of each item displayed as well. 
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
 Conflict: N/A|	Supporting Material: N/A
 
@@ -541,7 +541,7 @@ ID: F-13|	Type: Functional
 | ------ | ----- |
 PUC: 7, 22|	Originator: Zuodong Xie(October 15, 2018)
 Description|	The system must recognize when a player dies.
-Rationale|	When a playerís HP hits zero the system must recognize the player has died.
+Rationale|	When a player's HP hits zero the system must recognize the player has died.
 Fit Criterion|	The system will track each players HP and determine when it hits zero. 
 Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
 Conflict: N/A|	Supporting Material: N/A
@@ -550,7 +550,7 @@ ID: F-14|	Type: Functional
 | ------ | ----- |
 PUC: 7|	Originator: Zuodong Xie(October 15, 2018)
 Description|	The system must determine the respawn point of a player and their status.
-Rationale|	After a  playerís death they must respawn with their start of level status.
+Rationale|	After a  player's death they must respawn with their start of level status.
 Fit Criterion|	The system will track whether a player has died, after either player has, they will respawn at the beginning of the level with their initial level conditions.
 Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
 Conflict: N/A|	Supporting Material: N/A
@@ -568,7 +568,7 @@ ID: F-16|	Type: Functional
 | ------ | ----- |
 PUC: 8, 19, 14|	Originator: Zuodong Xie(October 15, 2018)
 Description|	The system must determine what items are dropped when an enemy is defeated.
-Rationale|	Playerís should randomly receive loot drops from enemies to add more meaning to defeating them, along with set loot from bosses. 
+Rationale|	Player's should randomly receive loot drops from enemies to add more meaning to defeating them, along with set loot from bosses. 
 Fit Criterion|	The system will randomly drop loot items when enemies are defeated or will drop enemy specific loot when determined (Bosses).
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
 Conflict: N/A|	Supporting Material: N/A
@@ -577,7 +577,7 @@ ID: F-17|	Type: Functional
 | ------ | ----- |
 PUC: 6, 14, 25|	Originator: Zhenjiang Yang(October 15, 2018)
 Description|	Players can upgrade their weapons using nebulite.
-Rationale|	Players need to be able to spend their in-game currency (nebulite) and require stronger weapons to keep up with the gameís difficulty curve.
+Rationale|	Players need to be able to spend their in-game currency (nebulite) and require stronger weapons to keep up with the game's difficulty curve.
 Fit Criterion|	Players will be able to upgrade and equip their weapons at home base, using acquired nebulite as currency. 
 Satisfaction: 3	Dissatisfaction: 5|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
@@ -720,7 +720,7 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-33|	Type: Functional
 | ------ | ----- |
 PUC: 22, 23|	Originator: Karnvir Bining(October 15, 2018)
-Description|	The system needs to track each playerís HP and increase it or decrease based on the given circumstances.
+Description|	The system needs to track each player's HP and increase it or decrease based on the given circumstances.
 Rationale|	System needs to properly apply health increases and decreases so that players are not cheated.
 Fit Criterion|	The system will track and display player HP, along with any increases or decreases of HP based on enemy attacks and HP pack retrievals.
 Satisfaction: 4	Dissatisfaction: 5|	Priority: High
@@ -777,7 +777,7 @@ ID: F-39|	Type: Functional
 PUC: 27|	Originator: Zhenjiang Yang(October 15, 2018)
 Description|	The system will track unlocked worlds and levels on the world map.
 Rationale|	Players expect to see all unlocked worlds and levels when they open the world map menu.
-Fit Criterion|	The system will update the world map based on the playerís progression through the game worlds and levels.
+Fit Criterion|	The system will update the world map based on the player's progression through the game worlds and levels.
 Satisfaction: 3	Dissatisfaction: 5|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
@@ -793,9 +793,9 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-41|	Type: Functional
 | ------ | ----- |
 PUC:  28|	Originator: Connor Simpson(October 15, 2018)
-Description|	The system will track each playerís status.
+Description|	The system will track each player's status.
 Rationale|	Players expect to see up to date stats when their status is selected from the pause menu.
-Fit Criterion|	The system will track and store the playersí status throughout the playthrough of the game in real-time.
+Fit Criterion|	The system will track and store the players' status throughout the playthrough of the game in real-time.
 Satisfaction: 3	Dissatisfaction: 5|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
@@ -821,7 +821,7 @@ ID: F-44|	Type: Functional
 | ------ | ----- |
 PUC:  31|	Originator: Karnvir Bining(October 15, 2018)
 Description|	The system un-pauses the game and resumes all tasks.
-Rationale|	If the system canít resume all the tasks, then the game cannot continue.
+Rationale|	If the system can't resume all the tasks, then the game cannot continue.
 Fit Criterion|	When a player un-pauses the system resumes all tasks that were previously paused.
 Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
 Conflict: N/A|	Supporting Material: N/A
@@ -829,7 +829,7 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-45|	Type: Functional
 | ------ | ----- |
 PUC:  32|	Originator: Karnvir Bining(October 15, 2018)
-Description|	Playerís can pause during a cutscene and choose to skip or resume it.
+Description|	Players can pause during a cutscene and choose to skip or resume it.
 Rationale|	Players should have the ability to pause during a cutscene if they need a break. Alternatively, they should also be allowed to skip the cutscene entirely 
 Fit Criterion|	Players can choose to pause a cut scene. Once paused they can skip the cutscene or resume the cutscene. 
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
@@ -842,6 +842,15 @@ Description|	The system allows for pausing, skipping or resuming of a cutscene.
 Rationale|	The system needs to respond to the players choice to pause, skip or resume a cutscene.
 Fit Criterion|	The system pauses all running tasks when the player inputs a pause on a cutscene. The system can also un-pause the cutscene and resume tasks if the player selects resume. Finally, the system will end the playback and load the post cutscene game state if skip scene is selected.
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-47|	Type: Functional
+| ------ | ----- |
+PUC:  6, 10, 33|	Originator: Connor Simpson(November 15, 2018)
+Description|	Players can access a shop to purchase new weapons and upgrades for Nebulite.
+Rationale|	Players need some place that allows them to improve their characters. 
+Fit Criterion|	Players will be able to upgrade and purchase new weapons at the shop, using acquired nebulite as currency.
+Satisfaction: 4	Dissatisfaction: 4|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
 ### Core Mechanics
