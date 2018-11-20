@@ -1,5 +1,7 @@
 # Validation and Verification
 
+## Tests can be found on the "testing" branch
+
 ### Note: Player tests Must be tested against both Player 1 and Player 2
 
 Requirement | Test | Location
