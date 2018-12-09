@@ -853,6 +853,51 @@ Fit Criterion|	Players will be able to upgrade and purchase new weapons at the s
 Satisfaction: 4	Dissatisfaction: 4|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
+ID: F-48|	Type: Functional
+| ------ | ----- |
+PUC:  |	Originator: David Hobson(Dec 9, 2018)
+Description|	Weapon position must be tracked and animated.
+Rationale|	Players need feedback to determine the direction they are shooting. 
+Fit Criterion|	Players will use the right stick to aim their weapon.
+Satisfaction: 2	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-49|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: David Hobson(Dec 9, 2018)
+Description|	Player movement and direction must be animated
+Rationale|	Players need feedback to determine they are moving in a certain direction. 
+Fit Criterion|	Players will use the left stick to animate the player movement
+Satisfaction: 3	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-50|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: David Hobson(Dec 9, 2018)
+Description|	The system needs to track each player's Armour and increase it or decrease based on the given circumstances.
+Rationale|	System needs to properly apply armour increases and decreases so that players are not cheated.
+Fit Criterion|	The system will track and display player armour, along with any increases or decreases of armour based on enemy attacks and restore armour retrievals.
+Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-51|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: David Hobson(Dec 9, 2018)
+Description|	The system needs to track each player's Speed and increase it or decrease based on the given circumstances.
+Rationale|	System needs to properly apply speed increases and decreases so that players are not cheated.
+Fit Criterion|	The system will track and display player speed, along with any increases or decreases of armour based on enemy attacks, traps, or specific interactions
+Satisfaction: 3	Dissatisfaction: 3|	Priority: Low
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-52|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: David Hobson(Dec 9, 2018)
+Description|	Player must be able to equip a weapon.
+Rationale|	Different weapons need to be equipped so the player can use them.
+Fit Criterion|	The system will track which gun is equipped and display the current gun along with its ammo count.
+Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
 ### Core Mechanics
 The following functional requirements relate to core mechanics of The Aluben Mission; 
 F-1 to F-11,
@@ -863,7 +908,7 @@ F-31,
 F-33,
 F-35, 
 F-38,
-F-43 to F-44
+F-43 to F-52
 
 ### Menu and other Systems
 The following functional requirements are focussed on menus and other systems within The Aluben Mission;
