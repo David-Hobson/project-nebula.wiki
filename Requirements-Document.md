@@ -898,6 +898,15 @@ Fit Criterion|	The system will track which gun is equipped and display the curre
 Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
+ID: F-53|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: David Hobson(Dec 9, 2018)
+Description|	System must track the players position and provide feedback to where the players are located.
+Rationale|	Players need to know what state they are in when playing in a level.
+Fit Criterion|	The system will track the midpoint between both players during regular gameplay.
+Satisfaction: 5	Dissatisfaction: 5|	Priority: High
+Conflict: N/A|	Supporting Material: N/A
+
 ### Core Mechanics
 The following functional requirements relate to core mechanics of The Aluben Mission; 
 F-1 to F-11,
@@ -908,7 +917,7 @@ F-31,
 F-33,
 F-35, 
 F-38,
-F-43 to F-52
+F-43 to F-53
 
 ### Menu and other Systems
 The following functional requirements are focussed on menus and other systems within The Aluben Mission;
