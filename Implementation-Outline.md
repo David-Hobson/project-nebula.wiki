@@ -23,8 +23,8 @@ Requirement | Function | Location
 17 | Upgrade <br> UpgradeWeapon <br> PurchaseWeapon | Player1Controller & Player2Controller <br> Weapon <br> Shop |
 18 | PurchaseWeapon <br> UpgradeWeapon| Shop <br> Weapon |
 19 | ExitMenu | UI
-20 | |
-21 | |
+20 | AccessSettings| UI
+21 | DisplaySettings| UI
 22 | StartDialogue <br> EndDialogue | NPC |
 23 | UpdateNebulite |
 24 | AddNebulite | Nebulite |
