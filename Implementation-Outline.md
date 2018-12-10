@@ -34,7 +34,7 @@ Requirement | Function | Location
 28 | mapActive <br> unlockedLevel | WorldMap |
 29 | PlayerPause | UI |
 30 | ExitLevel | UI |
-31 | isComplete | Puzzle |
+31 | PuzzleCompleted | Puzzle |
 32 | Dodge | Player1Controller & Player2Controller |
 33 | Damage <br> Heal <br> GetHealth <br> GetMaxHealth | Player1Controller & Player2Controller |
 34 | SaveGame | SaveLoad |
@@ -57,6 +57,6 @@ Requirement | Function | Location
 51 | GetSpeed <br> Upgrade | Player1Controller & Player2Controller |
 52 | EquipWeapon | Player1Controller <br> Player2Controller <br> Weapon |
 53 | CalculateCameraPosition | CameraControl |
-54 | | |
-55 | | |
-56 | | |
+54 | PuzzleStart <br> PuzzleInProgress <br> PuzzleInProgressState | Puzzle |
+55 | PuzzleFailed | Puzzle |
+56 | PuzzleRewards | Puzzle |
