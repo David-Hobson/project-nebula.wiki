@@ -907,6 +907,33 @@ Fit Criterion|	The system will track the midpoint between both players during re
 Satisfaction: 5	Dissatisfaction: 5|	Priority: High
 Conflict: N/A|	Supporting Material: N/A
 
+ID: F-54|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
+Description|	System must track when a puzzle is in progress.
+Rationale|	System must know when players are within a puzzle.
+Fit Criterion|	The system will track when a puzzle is started and progressing.
+Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-55|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
+Description|	System must track if a puzzle is failed.
+Rationale|	Game must act accordingly when a puzzle has failed. 
+Fit Criterion|	The system will track if a puzzles conditions have failed throughout the puzzle. 
+Satisfaction: 4	Dissatisfaction: 4|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-56|	Type: Functional
+| ------ | ----- |
+PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
+Description|	Players need to be rewarded when a puzzle is completed.
+Rationale|	Equipment or or new paths need to be given to players when they complete a puzzle.
+Fit Criterion|	The system will reward players when the puzzle requirements have been met.
+Satisfaction: 3	Dissatisfaction: 4|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
 ### Core Mechanics
 The following functional requirements relate to core mechanics of The Aluben Mission; 
 F-1 to F-11,
