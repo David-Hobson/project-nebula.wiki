@@ -1,0 +1,183 @@
+# Feedback Plan
+
+### Other Document Modifications: None
+
+# Response to Issues
+
+| Issue # | Name | Why | What | Priority | Strategy|
+|:-------:|------|-----|------|----------|---------|
+| 7 | [Suggestion: Add Sound Controls](https://github.com/David-Hobson/project-nebula/issues/7) | | | | |
+| 8 | [Suggestion: Better labelling for remapping controls](https://github.com/David-Hobson/project-nebula/issues/8) | | | | |
+| 9 | [Bug: No way to exit game?](https://github.com/David-Hobson/project-nebula/issues/9) | | | | |
+| 10 | [Bug: Can't give secondary mapping to movement controls](https://github.com/David-Hobson/project-nebula/issues/10) | | | | |
+| 11 | [Bug: Character movement bugged](https://github.com/David-Hobson/project-nebula/issues/11) | | | | |
+| 12 | [Bug: Able to leave the map](https://github.com/David-Hobson/project-nebula/issues/12) | | | | |
+| 13 | [Bug: Camera not focused on controlled character.](https://github.com/David-Hobson/project-nebula/issues/13) | | | | |
+| 14 | [Suggestion: Controls not fully explained](https://github.com/David-Hobson/project-nebula/issues/14) | | | | |
+| 15 | [Suggestion: Unable to shoot sideways](https://github.com/David-Hobson/project-nebula/issues/15) | | | | |
+| 16 | [Bug: The enemy are only attacking the character I am controlling](https://github.com/David-Hobson/project-nebula/issues/16) | | | | |
+| 17 | [Suggestion: Text made clearer in game](https://github.com/David-Hobson/project-nebula/issues/17) | | | | |
+| 18 | [Suggestion: Make game testable with one user](https://github.com/David-Hobson/project-nebula/issues/18) | | | | |
+| 19 | [[Damian] SUGGESTION 1: Remap Analog Movement to Character Aiming](https://github.com/David-Hobson/project-nebula/issues/19) | | | | |
+| 20 | [[Damian] ISSUE 2: Player can exploit Slimes to push them Out of Bounds](https://github.com/David-Hobson/project-nebula/issues/20) | | | | |
+| 21 | [[Damian] ISSUE 3: Enemies cannot do Continuous Damage on Player.](https://github.com/David-Hobson/project-nebula/issues/21) | | | | |
+| 22 | [[Damian] SUGGESTION 4: Add Indicator on UI for Amount of Collected Keys](https://github.com/David-Hobson/project-nebula/issues/22) | | | | |
+| 23 | [[Damian] ISSUE 5: Despawn Keys from Map after being Collected](https://github.com/David-Hobson/project-nebula/issues/23) | | | | |
+| 24 | [[Damian] SUGGESTION 6: Add Split-Screen when Players Move Far Apart](https://github.com/David-Hobson/project-nebula/issues/24) | | | | |
+| 25 | [[Damian] ISSUE 7: Boss Room can be Exploited for a Quick Victory](https://github.com/David-Hobson/project-nebula/issues/25) | | | | |
+| 26 | [[Damian] ISSUE 8: Boss will not Target nor Attack Player 2](https://github.com/David-Hobson/project-nebula/issues/26) | | | | |
+| 27 | [[Damian] SUGGESTION 9: Blue Highlight on "Start" Button is Confusing](https://github.com/David-Hobson/project-nebula/issues/27) | | | | |
+| 28 | [[Damian] SUGGESTION 10: Increase Crystal's Travel Speed](https://github.com/David-Hobson/project-nebula/issues/28) | | | | |
+| 29 | [ISSUE: Multiple menu options highlighted](https://github.com/David-Hobson/project-nebula/issues/29) | | | | |
+| 30 | [ISSUE: Controls option is permanently highlighted](https://github.com/David-Hobson/project-nebula/issues/30) | | | | |
+| 31 | [ISSUE: Cannot rotate gun to face left](https://github.com/David-Hobson/project-nebula/issues/31) | | | | |
+| 32 | [ISSUE: Gun direction does not follow joystick direction](https://github.com/David-Hobson/project-nebula/issues/32) | | | | |
+| 33 | [SUGGESTION: Feedback sound when players collect crystals](https://github.com/David-Hobson/project-nebula/issues/33) | | | | |
+| 34 | [SUGGESTION: Add explanation of what the crystals are for](https://github.com/David-Hobson/project-nebula/issues/34) | | | | |
+| 35 | [SUGGESTION: Add counter for amount of crystals players have](https://github.com/David-Hobson/project-nebula/issues/35) | | | | |
+| 36 | [SUGGESTION: Make switches initially red, which turn green after players activate it](https://github.com/David-Hobson/project-nebula/issues/36) | | | | |
+| 37 | [SUGGESTION: Keep gun direction to last set direction](https://github.com/David-Hobson/project-nebula/issues/37) | | | | |
+| 38 | [ISSUE: Instruction text overlap each other](https://github.com/David-Hobson/project-nebula/issues/38) | | | | |
+| 39 | [ISSUE 1: top sprite overlaps bottom sprite incorrectly](https://github.com/David-Hobson/project-nebula/issues/39) | | | | |
+| 40 | [ISSUE 2: can walk on right pit](https://github.com/David-Hobson/project-nebula/issues/40) | | | | |
+| 41 | [ISSUE 3: bulb hitbox too tall](https://github.com/David-Hobson/project-nebula/issues/41) | | | | |
+| 42 | [ISSUE 4: Dead player respawns when entering boss room](https://github.com/David-Hobson/project-nebula/issues/42) | | | | |
+| 43 | [ISSUE 5: Shots clipping/not clipping walls - inconsistent](https://github.com/David-Hobson/project-nebula/issues/43) | | | | |
+| 44 | [ISSUE 6: Player can clip bullets through boss room walls](https://github.com/David-Hobson/project-nebula/issues/44) | | | | |
+| 45 | [ISSUE 7: boss HP bar covers centre screen](https://github.com/David-Hobson/project-nebula/issues/45) | | | | |
+| 46 | [ISSUE 8: Boss breaks when player 1 dies](https://github.com/David-Hobson/project-nebula/issues/46) | | | | |
+| 47 | [SUGGESTION 9: Floors and walls are difficult to differentiate](https://github.com/David-Hobson/project-nebula/issues/47) | | | | |
+| 48 | [SUGGESTION 10: A/V Feedback on switches](https://github.com/David-Hobson/project-nebula/issues/48) | | | | |
+| 49 | [Issue: Game will start even if no controllers are connected/only 1 player.](https://github.com/David-Hobson/project-nebula/issues/49) | | | | |
+| 50 | [Issue: No pause menu or way to exit the game.](https://github.com/David-Hobson/project-nebula/issues/50) | | | | |
+| 51 | [Suggestion: Add color/icon representative of each player to their HP bar / player info.](https://github.com/David-Hobson/project-nebula/issues/51) | | | | |
+| 52 | [Issue: No way to mute or disable game audio.](https://github.com/David-Hobson/project-nebula/issues/52) | | | | |
+| 53 | [Issue: Main menu options are highlighted after selection and don't return to un-selected state.](https://github.com/David-Hobson/project-nebula/issues/53) | | | | |
+| 54 | [Suggestion: Add animation or -X HP counter above head for when player gets attacked so they know they got hit.](https://github.com/David-Hobson/project-nebula/issues/54) | | | | |
+| 55 | [Suggestion: Add a knockback animation for when an enemy hits the player instead of just pushing them.](https://github.com/David-Hobson/project-nebula/issues/55) | | | | |
+| 56 | [Suggestion: Add a way to heal.](https://github.com/David-Hobson/project-nebula/issues/56) | | | | |
+| 57 | [Suggestion: Don't spawn boss until player's enter the room and seal the dungeon wall behind them.](https://github.com/David-Hobson/project-nebula/issues/57) | | | | |
+| 58 | [Issue: Boss clips through wall and is un-killable.](https://github.com/David-Hobson/project-nebula/issues/58) | | | | |
+| 59 | [<Issues> The gun can’t stay with the body's direction consistently.](https://github.com/David-Hobson/project-nebula/issues/59) | | | | |
+| 60 | [<Issues> The map constraints bug on right side of level 1 map.](https://github.com/David-Hobson/project-nebula/issues/60) | | | | |
+| 61 | [<Suggestion>The game can provide more objectives tips for the players.](https://github.com/David-Hobson/project-nebula/issues/61) | | | | |
+| 62 | [<Suggestion>Level 1 should include more enemy AI.](https://github.com/David-Hobson/project-nebula/issues/62) | | | | |
+| 63 | [<Suggestion>The game should include more interactive keys.](https://github.com/David-Hobson/project-nebula/issues/63) | | | | |
+| 64 | [<Issues>The minion enemy can’t constant deal damage to the players.](https://github.com/David-Hobson/project-nebula/issues/64) | | | | |
+| 65 | [<Suggestion>The game should include a mouse clicked pause menu.](https://github.com/David-Hobson/project-nebula/issues/65) | | | | |
+| 66 | [<Suggestion>The game should allow controls by keyboard.](https://github.com/David-Hobson/project-nebula/issues/66) | | | | |
+| 67 | [<Suggestion>The game should change the font and size of the tips.](https://github.com/David-Hobson/project-nebula/issues/67) | | | | |
+| 68 | [<Suggestion>The game should add animation of player holding gun in different direction.](https://github.com/David-Hobson/project-nebula/issues/68) | | | | |
+| 69 | [Issue: Right analog stick mismapped on Xbox controller](https://github.com/David-Hobson/project-nebula/issues/69) | | | | |
+| 70 | [Suggestion: Pause game when unfocused](https://github.com/David-Hobson/project-nebula/issues/70) | | | | |
+| 71 | [Issue: After Player 1 dies, projectile firing monsters miss their shots](https://github.com/David-Hobson/project-nebula/issues/71) | | | | |
+| 72 | [Suggestion: Implement a checkpoint/respawn system](https://github.com/David-Hobson/project-nebula/issues/72) | | | | |
+| 73 | [Issue: Second Xbox controller not detected](https://github.com/David-Hobson/project-nebula/issues/73) | | | | |
+| 74 | [Issue: Monsters not damaging Player 2 when targeting Player 1](https://github.com/David-Hobson/project-nebula/issues/74) | | | | |
+| 75 | [Issue: Monsters and Crystals not targeting Red player](https://github.com/David-Hobson/project-nebula/issues/75) | | | | |
+| 76 | [Bug 1: the mac build is broken](https://github.com/David-Hobson/project-nebula/issues/76) | | | | |
+| 77 | [Suggestion: Hide mouse cursor during gameplay](https://github.com/David-Hobson/project-nebula/issues/77) | | | | |
+| 78 | [Suggestion 1: move with direction keys in main menu panel](https://github.com/David-Hobson/project-nebula/issues/78) | | | | |
+| 79 | [Issue: Player can walk on top of tube things in left area](https://github.com/David-Hobson/project-nebula/issues/79) | | | | |
+| 80 | [Issue: Boss bullets are stuck midair after Blue Player dies](https://github.com/David-Hobson/project-nebula/issues/80) | | | | |
+| 81 | [Bug 2: sometimes 2P gets pushed if he is at the edge of the camera](https://github.com/David-Hobson/project-nebula/issues/81) | | | | |
+| 82 | [[Bug] enemy does not attack player 2](https://github.com/David-Hobson/project-nebula/issues/82) | | | | |
+| 83 | [[Suggestion] Add health bar on the player and enemies](https://github.com/David-Hobson/project-nebula/issues/83) | | | | |
+| 84 | [[Bug] When player 1 died, the enemies are still attacking player 1](https://github.com/David-Hobson/project-nebula/issues/84) | | | | |
+| 85 | [[Suggestion] players can revive each other](https://github.com/David-Hobson/project-nebula/issues/85) | | | | |
+| 86 | [[Suggestion] Add a arrow on top of the character to show which player is controlling it](https://github.com/David-Hobson/project-nebula/issues/86) | | | | |
+| 87 | [[Bug] enemy can push me out of screen when controlling just 1 character](https://github.com/David-Hobson/project-nebula/issues/87) | | | | |
+| 88 | [[Suggestion] add a mini map](https://github.com/David-Hobson/project-nebula/issues/88) | | | | |
+| 89 | [[Suggestion] Add anti-stuck feature](https://github.com/David-Hobson/project-nebula/issues/89) | | | | |
+| 90 | [Issue: Player shooting sound effect "crackling"](https://github.com/David-Hobson/project-nebula/issues/90) | | | | |
+| 91 | [SUGGESTION 1: Make the game playable with keyboard and mouse](https://github.com/David-Hobson/project-nebula/issues/91) | | | | |
+| 92 | [ISSUE: Aiming is inconsistent (right aims upwards, etc.)](https://github.com/David-Hobson/project-nebula/issues/92) | | | | |
+| 93 | [ISSUE: Cannot aim left](https://github.com/David-Hobson/project-nebula/issues/93) | | | | |
+| 94 | [ISSUE 2: Can push players by moving camera](https://github.com/David-Hobson/project-nebula/issues/94) | | | | |
+| 95 | [SUGGESTION 3: Rebindable Keys](https://github.com/David-Hobson/project-nebula/issues/95) | | | | |
+| 96 | [SUGGESTION: Support different controllers](https://github.com/David-Hobson/project-nebula/issues/96) | | | | |
+| 97 | [SUGGESTION 4: Limit shooting speed](https://github.com/David-Hobson/project-nebula/issues/97) | | | | |
+| 98 | [SUGGESTION: Prevent shooting through walls](https://github.com/David-Hobson/project-nebula/issues/98) | | | | |
+| 99 | [SUGGESTION: Add feedback (sound or haptic) when getting hurt/hit](https://github.com/David-Hobson/project-nebula/issues/99) | | | | |
+| 100 | [SUGGESTION 5: Some sort of screen when you win](https://github.com/David-Hobson/project-nebula/issues/100) | | | | |
+| 101 | [SUGGESTION 6: Make walls clearer](https://github.com/David-Hobson/project-nebula/issues/101) | | | | |
+| 102 | [SUGGESTION: Short invulnerability period after getting hit](https://github.com/David-Hobson/project-nebula/issues/102) | | | | |
+| 103 | [SUGGESTION 7: Some sort of way to tell how much damage an enemy can do.](https://github.com/David-Hobson/project-nebula/issues/103) | | | | |
+| 104 | [ISSUE 8: Floating eyeball continually missing](https://github.com/David-Hobson/project-nebula/issues/104) | | | | |
+| 105 | [SUGGESTION: Visual indication for switches that are on](https://github.com/David-Hobson/project-nebula/issues/105) | | | | |
+| 106 | [ISSUE: The eyeball has an inconsistent hitbox](https://github.com/David-Hobson/project-nebula/issues/106) | | | | |
+| 107 | [ISSUE: Text overlaps](https://github.com/David-Hobson/project-nebula/issues/107) | | | | |
+| 108 | [ISSUE 9: Shooting wrong way (and standing in wall)](https://github.com/David-Hobson/project-nebula/issues/108) | | | | |
+| 109 | [ISSUE 10: Eyeball lasers just stop](https://github.com/David-Hobson/project-nebula/issues/109) | | | | |
+| 110 | [Issue 1 (Confusion): Instructions to aim behind the player's original direction is unclear.](https://github.com/David-Hobson/project-nebula/issues/110) | | | | |
+| 111 | [ISSUE: Boss can be chased off the map](https://github.com/David-Hobson/project-nebula/issues/111) | | | | |
+| 112 | [Issue 2 (Bug): Invisible Crystal pickup?](https://github.com/David-Hobson/project-nebula/issues/112) | | | | |
+| 113 | [Issue 3(Bug): Inconsistent pickup feed back](https://github.com/David-Hobson/project-nebula/issues/113) | | | | |
+| 114 | [Issue 4(Bug): Pickup Gravity does not work consistently when both players are alive.](https://github.com/David-Hobson/project-nebula/issues/114) | | | | |
+| 115 | [Issue 5(Suggestion): Boss AI/Attack Pattern Only Targeting player one.](https://github.com/David-Hobson/project-nebula/issues/115) | | | | |
+| 116 | [Issue 6(Bug/Suggestion): Shooting Dead Angles](https://github.com/David-Hobson/project-nebula/issues/116) | | | | |
+| 117 | [Issue 7(Bug): Damage at least from close ranged mobs are only applied on character movement or re-entry of collision.](https://github.com/David-Hobson/project-nebula/issues/117) | | | | |
+| 118 | [ISSUE: Standalone Build Does Not Run On Mac](https://github.com/David-Hobson/project-nebula/issues/118) | | | | |
+| 119 | [Issue 8(Suggestion): Enlarge in-game text from the in-game objects to make for easier readability.](https://github.com/David-Hobson/project-nebula/issues/119) | | | | |
+| 120 | [Issue 9 (Bug): Boss room music can be stopped by exiting boss room.](https://github.com/David-Hobson/project-nebula/issues/120) | | | | |
+| 121 | [Issue 10(Bug): No collision with Boss](https://github.com/David-Hobson/project-nebula/issues/121) | | | | |
+| 122 | [Suggestion: Different opponents should deal different damage](https://github.com/David-Hobson/project-nebula/issues/122) | | | | |
+| 123 | [Bug Report: When player one dies from boss, boss freezes and player 2 can only deal one damage per hit. The boss' health goes negative and doesn't unfreeze/die](https://github.com/David-Hobson/project-nebula/issues/123) | | | | |
+| 124 | [Suggestion: Main menu on Xbox controller select is B button, should be A](https://github.com/David-Hobson/project-nebula/issues/124) | | | | |
+| 125 | [Suggestion: No audio feedback of opponent projectile or when an opponent gets hit/dies](https://github.com/David-Hobson/project-nebula/issues/125) | | | | |
+| 126 | [Bug Report: No collision detection on space window/liquid tank on the right side of map](https://github.com/David-Hobson/project-nebula/issues/126) | | | | |
+| 127 | [Suggestion: Space windows can be misleading as it looks to similar to the out of bounds space. Hard to tell I'm supposed to walk through them](https://github.com/David-Hobson/project-nebula/issues/127) | | | | |
+| 128 | [Bug Report: Player 2 left the map at the brick wall when going for the most bottom left switch when you first encounter enemies. Happened on multiple occurrences.](https://github.com/David-Hobson/project-nebula/issues/128) | | | | |
+| 129 | [ISSUE: Player got clipped through wall by enemy and was able to roam around map outside borders](https://github.com/David-Hobson/project-nebula/issues/129) | | | | |
+| 130 | [Bug Report: Player was able to kill two dragon monsters at the same time when they were beside each other](https://github.com/David-Hobson/project-nebula/issues/130) | | | | |
+| 131 | [SUGGESTION: Liquid vat like asset looks like it should be on one tile but blocks two tiles](https://github.com/David-Hobson/project-nebula/issues/131) | | | | |
+| 132 | [ISSUE: Character looks one way but is firing the other](https://github.com/David-Hobson/project-nebula/issues/132) | | | | |
+| 133 | [Bug Report: Players are able to shoot through walls/barriers while the opponents projectiles can not travel through the barriers at the bottom of the map.](https://github.com/David-Hobson/project-nebula/issues/133) | | | | |
+| 134 | [ISSUE: Some of the liquid vats in the western rooms have no hitbox](https://github.com/David-Hobson/project-nebula/issues/134) | | | | |
+| 135 | [Suggestion: Barriers at bottom of the map that block the switches in a certain direction do no look like barriers.](https://github.com/David-Hobson/project-nebula/issues/135) | | | | |
+| 136 | [ISSUE: Boss only targets player 1 and player 2 takes no damage when walking through boss while its tracking player 1](https://github.com/David-Hobson/project-nebula/issues/136) | | | | |
+| 137 | [SUGGESTION: Buttons shouldnt say yes the second time you walk over them so you know you already triggered it](https://github.com/David-Hobson/project-nebula/issues/137) | | | | |
+| 138 | [SUGGESTION: Red based liquid vats?](https://github.com/David-Hobson/project-nebula/issues/138) | | | | |
+| 139 | [SUGGESTION: "each switch has its own rhythm" whaaaaaaaaa?](https://github.com/David-Hobson/project-nebula/issues/139) | | | | |
+| 140 | [ISSUE: Characters walk in place when controller stick is lightly released and then not touched](https://github.com/David-Hobson/project-nebula/issues/140) | | | | |
+| 141 | [Bug Report: Boss turned red prematurely when player 1 died](https://github.com/David-Hobson/project-nebula/issues/141) | | | | |
+| 142 | [Suggestion: Allow only mouse OR controller on start screen](https://github.com/David-Hobson/project-nebula/issues/142) | | | | |
+| 143 | [Bug: Start screen Gamepad controls unresponsive if you game goes out of focus.](https://github.com/David-Hobson/project-nebula/issues/143) | | | | |
+| 144 | [Bug: Title screen: After selecting controls, and going back out, controls stay highlighted](https://github.com/David-Hobson/project-nebula/issues/144) | | | | |
+| 145 | [Bug: cannot aim left](https://github.com/David-Hobson/project-nebula/issues/145) | | | | |
+| 146 | [Bug: Direction of gun always defaults back to facing right](https://github.com/David-Hobson/project-nebula/issues/146) | | | | |
+| 147 | [Suggestion: Gun default orientation should by aligned with character direction](https://github.com/David-Hobson/project-nebula/issues/147) | | | | |
+| 148 | [Bug: Aiming up and down seems to only work depending on what previous direction it was aimed towards is](https://github.com/David-Hobson/project-nebula/issues/148) | | | | |
+| 149 | [Suggestion: Add support for d-pad for controller for movement](https://github.com/David-Hobson/project-nebula/issues/149) | | | | |
+| 150 | [Suggestion: remap X to circle, and vice versa. (A and B on xbox).](https://github.com/David-Hobson/project-nebula/issues/150) | | | | |
+| 151 | [Suggestion: Position popup text from environment readable objects not easily readable.](https://github.com/David-Hobson/project-nebula/issues/151) | | | | |
+| 152 | [Bug: enemies can "push" you through a wall](https://github.com/David-Hobson/project-nebula/issues/152) | | | | |
+| 153 | [Bugs: obstacles have bigger rigid body then visuals](https://github.com/David-Hobson/project-nebula/issues/153) | | | | |
+| 154 | [Suggestions: Colors look very "dry"](https://github.com/David-Hobson/project-nebula/issues/154) | | | | |
+| 155 | [Suggestion 1: Bind mouse to game window.](https://github.com/David-Hobson/project-nebula/issues/155) | | | | |
+| 156 | [Suggestions: Players can freely push and move other players](https://github.com/David-Hobson/project-nebula/issues/156) | | | | |
+| 157 | [Issue 2: Aliasing on wall tiles](https://github.com/David-Hobson/project-nebula/issues/157) | | | | |
+| 158 | [Suggestion 3: Give users way to rebind buttons](https://github.com/David-Hobson/project-nebula/issues/158) | | | | |
+| 159 | [Issue 4: Some floor tiles are missing but player can still walk over them](https://github.com/David-Hobson/project-nebula/issues/159) | | | | |
+| 160 | [Suggestion 5: Fade ending of looped music.](https://github.com/David-Hobson/project-nebula/issues/160) | | | | |
+| 161 | [Suggestion 6: Give the player a "Switches Remaining Count" when attempting to use the door.](https://github.com/David-Hobson/project-nebula/issues/161) | | | | |
+| 162 | [Issue 7: Enemies can shoot through walls](https://github.com/David-Hobson/project-nebula/issues/162) | | | | |
+| 163 | [Suggestion 8: Add more coop puzzles](https://github.com/David-Hobson/project-nebula/issues/163) | | | | |
+| 164 | [Issue 8: Boss freezes and stops moving when player is slightly out of range](https://github.com/David-Hobson/project-nebula/issues/164) | | | | |
+| 165 | [Suggestion 9: Add feedback when player hp is restored.](https://github.com/David-Hobson/project-nebula/issues/165) | | | | |
+| 166 | [Issue #10: Boss room music does not loop when finished.](https://github.com/David-Hobson/project-nebula/issues/166) | | | | |
+
+# Issue Analysis
+Summarize the issues in a paragraph then group them in table to show. 
+
+
+| Category | Issue # | Analysis |
+|----------|---------|----------|
+
+
+# Revised Project Schedule
+### Strategy
+Write what our strategy moving forward is then come up with a schedule with deadlines and what we need for each deadline.
+
+| Task | Date | Components |
+|------|------|------------|
