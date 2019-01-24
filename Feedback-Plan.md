@@ -175,6 +175,9 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 # Issue Analysis
 Summarize the issues in a paragraph then group them in table to show. 
 
+Category: A name to classify the issues (key rebind, Mouse & Keyboard, etc.)
+Issue #: The issue numbers grouped together
+Analysis: Why they are grouped, What is being done, etc.
 
 | Category | Issue # | Analysis |
 |----------|---------|----------|
@@ -183,6 +186,10 @@ Summarize the issues in a paragraph then group them in table to show.
 # Revised Project Schedule
 ### Strategy
 Write what our strategy moving forward is then come up with a schedule with deadlines and what we need for each deadline.
+
+Task: Fancy title
+Date: If I have to explain this...
+Components: Things complete as part of the task. (Levels, Mechanics, Feature, Document, etc.)
 
 | Task | Date | Components |
 |------|------|------------|
