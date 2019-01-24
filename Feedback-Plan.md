@@ -4,6 +4,11 @@
 
 # Response to Issues
 
+Why: why was that feedback given?  
+What: What is the real problem behind it (bug in function or issue with design choice)  
+Priority: What is the Priority for fixing (Low, High, etc.)  
+Strategy: How will it be addressed (Fix bug in code, redesign, etc.)  
+
 | Issue # | Name | Why | What | Priority | Strategy|
 |:-------:|------|-----|------|----------|---------|
 | 7 | [Suggestion: Add Sound Controls](https://github.com/David-Hobson/project-nebula/issues/7) | | | | |
