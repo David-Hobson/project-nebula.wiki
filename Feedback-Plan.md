@@ -181,6 +181,7 @@ Analysis: Why they are grouped, What is being done, etc.
 
 | Category | Issue # | Analysis |
 |----------|---------|----------|
+|the Enemy only targets Player 1| 16,26,46,71,74,75,80,82,84,115,123,136,141|In enemy and boss script, the boss and enemy only target player 1 as their target. So, the enemy will not attack player 2. If the player 1 dies, the boss has no target to attack. In this case, the boss will freeze. It is a bug in code. We will fix this soon. In our design, all the enemy will randomly choose a player as a target except there are some puzzles that the enemy may choose special character as target.|
 
 
 # Revised Project Schedule
