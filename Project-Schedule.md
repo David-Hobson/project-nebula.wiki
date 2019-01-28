@@ -1,0 +1,10 @@
+# Revised Project Schedule
+### Strategy
+Write what our strategy moving forward is then come up with a schedule with deadlines and what we need for each deadline.  
+
+Task: Fancy title  
+Date: Date for completion. The deadline for the task.  
+Components: Things complete as part of the task. (Levels, Mechanics, Feature, Document, etc.)  
+
+| Task | Date | Components |
+|------|------|------------|
