@@ -25,12 +25,12 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 18 | [Suggestion: Make game testable with one user](https://github.com/David-Hobson/project-nebula/issues/18) | | | | |
 | 19 | [[Damian] SUGGESTION 1: Remap Analog Movement to Character Aiming](https://github.com/David-Hobson/project-nebula/issues/19) | | | | |
 | 20 | [[Damian] ISSUE 2: Player can exploit Slimes to push them Out of Bounds](https://github.com/David-Hobson/project-nebula/issues/20) | | | | |
-| 21 | [[Damian] ISSUE 3: Enemies cannot do Continuous Damage on Player.](https://github.com/David-Hobson/project-nebula/issues/21) | | | | |
+| 21 | [[Damian] ISSUE 3: Enemies cannot do Continuous Damage on Player.](https://github.com/David-Hobson/project-nebula/issues/21) |there is no continuous collision check between two objects |mistake of Default collision function between two objects in unity |medium | build another function to improve the collision check.|
 | 22 | [[Damian] SUGGESTION 4: Add Indicator on UI for Amount of Collected Keys](https://github.com/David-Hobson/project-nebula/issues/22) | | | | |
 | 23 | [[Damian] ISSUE 5: Despawn Keys from Map after being Collected](https://github.com/David-Hobson/project-nebula/issues/23) | | | | |
 | 24 | [[Damian] SUGGESTION 6: Add Split-Screen when Players Move Far Apart](https://github.com/David-Hobson/project-nebula/issues/24) | | | | |
-| 25 | [[Damian] ISSUE 7: Boss Room can be Exploited for a Quick Victory](https://github.com/David-Hobson/project-nebula/issues/25) | | | | |
-| 26 | [[Damian] ISSUE 8: Boss will not Target nor Attack Player 2](https://github.com/David-Hobson/project-nebula/issues/26) | | | | |
+| 25 | [[Damian] ISSUE 7: Boss Room can be Exploited for a Quick Victory](https://github.com/David-Hobson/project-nebula/issues/25) |The Players can beat boss before the boss found them | Data problem in code. The boss does not attack the players if he is far from the players|High |Collect more data and reprogram the distance between the players and the boss |
+| 26 | [[Damian] ISSUE 8: Boss will not Target nor Attack Player 2](https://github.com/David-Hobson/project-nebula/issues/26) |the Enemy does not attack player2 |It’s a bug in enemy script. The enemy only choose player 1 as their target. | High| Fix bug in code|
 | 27 | [[Damian] SUGGESTION 9: Blue Highlight on "Start" Button is Confusing](https://github.com/David-Hobson/project-nebula/issues/27) | | | | |
 | 28 | [[Damian] SUGGESTION 10: Increase Crystal's Travel Speed](https://github.com/David-Hobson/project-nebula/issues/28) | User feels the collectables should be faster than the player | Current design has pickups travel same speed as player | Low | Will increase the speed of collectable pickup |
 | 29 | [ISSUE: Multiple menu options highlighted](https://github.com/David-Hobson/project-nebula/issues/29) | | | | |
