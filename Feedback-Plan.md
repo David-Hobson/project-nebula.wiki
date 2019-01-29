@@ -49,15 +49,15 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 42 | [ISSUE 4: Dead player respawns when entering boss room](https://github.com/David-Hobson/project-nebula/issues/42) | | | | |
 | 43 | [ISSUE 5: Shots clipping/not clipping walls - inconsistent](https://github.com/David-Hobson/project-nebula/issues/43) | | | | |
 | 44 | [ISSUE 6: Player can clip bullets through boss room walls](https://github.com/David-Hobson/project-nebula/issues/44) | | | | |
-| 45 | [ISSUE 7: boss HP bar covers centre screen](https://github.com/David-Hobson/project-nebula/issues/45) | | | | |
+| 45 | [ISSUE 7: boss HP bar covers centre screen](https://github.com/David-Hobson/project-nebula/issues/45) |Boss HP bar covers centre screen|Various resolutions were not taken into account|low|take into account different resolutions|
 | 46 | [ISSUE 8: Boss breaks when player 1 dies](https://github.com/David-Hobson/project-nebula/issues/46) |The Boss become unresponsive when player 1 dies | It’s a bug in boss script. The boss only choose player 1 as their target.|High|Same as [Issue #16](https://github.com/David-Hobson/project-nebula/issues/16) Fix bug in code |
 | 47 | [SUGGESTION 9: Floors and walls are difficult to differentiate](https://github.com/David-Hobson/project-nebula/issues/47) | | | | |
 | 48 | [SUGGESTION 10: A/V Feedback on switches](https://github.com/David-Hobson/project-nebula/issues/48) | | | | |
 | 49 | [Issue: Game will start even if no controllers are connected/only 1 player.](https://github.com/David-Hobson/project-nebula/issues/49) | | | | |
 | 50 | [Issue: No pause menu or way to exit the game.](https://github.com/David-Hobson/project-nebula/issues/50) | User couldn't find the pause key or exit the game | Game currently hasn't implemented the ability to pause and exit the game | High | As said with [Issue #9](https://github.com/David-Hobson/project-nebula/issues/9) the ability to exit is planned |
-| 51 | [Suggestion: Add color/icon representative of each player to their HP bar / player info.](https://github.com/David-Hobson/project-nebula/issues/51) | | | | |
-| 52 | [Issue: No way to mute or disable game audio.](https://github.com/David-Hobson/project-nebula/issues/52) | | | | |
-| 53 | [Issue: Main menu options are highlighted after selection and don't return to un-selected state.](https://github.com/David-Hobson/project-nebula/issues/53) | | | | |
+| 51 | [Suggestion: Add color/icon representative of each player to their HP bar / player info.](https://github.com/David-Hobson/project-nebula/issues/51) |User cannot tell player info in game| No colour difference are assigned to player’s info|Medium| Assign different colours and texts to player’s info|
+| 52 | [Issue: No way to mute or disable game audio.](https://github.com/David-Hobson/project-nebula/issues/52) |User cannot change audio setting| Audio setting not implemented |High | Implement audio setting in game and pause menu|
+| 53 | [Issue: Main menu options are highlighted after selection and don't return to un-selected state.](https://github.com/David-Hobson/project-nebula/issues/53) |Menus are highlighted| It’s a bug in animator. Highlight option was selected |High | Same as issue #30, #144. Will be fixed in unity |
 | 54 | [Suggestion: Add animation or -X HP counter above head for when player gets attacked so they know they got hit.](https://github.com/David-Hobson/project-nebula/issues/54) | | | | |
 | 55 | [Suggestion: Add a knockback animation for when an enemy hits the player instead of just pushing them.](https://github.com/David-Hobson/project-nebula/issues/55) | | | | |
 | 56 | [Suggestion: Add a way to heal.](https://github.com/David-Hobson/project-nebula/issues/56) | User was unable to recover health | The ability to heal has not been implemented | Medium | Having some method of healing is planned to be added |
