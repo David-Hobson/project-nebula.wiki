@@ -69,7 +69,7 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 62 | [<Suggestion>Level 1 should include more enemy AI.](https://github.com/David-Hobson/project-nebula/issues/62) |The enemy only walks toward the players right now | there are a lot of works for AI, we need more time to build good enemy AI| high| build more enemy AI function in code|
 | 63 | [<Suggestion>The game should include more interactive keys.](https://github.com/David-Hobson/project-nebula/issues/63) | | | | |
 | 64 | [<Issues>The minion enemy can’t constant deal damage to the players.](https://github.com/David-Hobson/project-nebula/issues/64) |there is no continuous collision check between two objects |mistake of Default collision function between two objects in unity | medium| Same as [Issue #21](https://github.com/David-Hobson/project-nebula/issues/21) build another function to improve the collision check.|
-| 65 | [<Suggestion>The game should include a mouse clicked pause menu.](https://github.com/David-Hobson/project-nebula/issues/65) | User couldn't figure out how to pause | Game currently doesn't provide any instruction on controls | Low | Providing instructions on controls and how to play is planned but not a priority |
+| 65 | [<Suggestion>The game should include a mouse clicked pause menu.](https://github.com/David-Hobson/project-nebula/issues/65) | User couldn't figure out how to pause | Game's controls not clear enough | Low | Providing instructions on controls and how to play is planned but not a priority |
 | 66 | [<Suggestion>The game should allow controls by keyboard.](https://github.com/David-Hobson/project-nebula/issues/66) | User wants to play using a keyboard | Game's controls are buggy and not fully implemented on controller | None | Keyboard use is not going to be implemented as it is meant to be played with a controller. Developing additional control layout for a platform we aren't designing for is not happening. The game's controls are rough right now and will be improved so it feels better on controller. |
 | 67 | [<Suggestion>The game should change the font and size of the tips.](https://github.com/David-Hobson/project-nebula/issues/67) | | | | |
 | 68 | [<Suggestion>The game should add animation of player holding gun in different direction.](https://github.com/David-Hobson/project-nebula/issues/68) | | | | |
@@ -189,13 +189,4 @@ Analysis: Why they are grouped, What is being done, etc.
 |Continuous collision |21,64,117|These issues are about continuous collision. In unity, the collision function will be called only once if two objects are kept being together after first collision. In this case, the players will not be damaged multiple times after the first collision if the players do not move. We will add a function to empower all the enemies to avoid this problem. The players will be pushed back for a certain distance if they collide with the enemies. |
 |The boss freeze when player is slightly out of range|25,164|These issues are about the distance between the player and the enemy. In our current design, if the players are far from the enemies, they will not be targeted by the enemies. This is a puzzle game. We want our players to spend most of the time to solve puzzles instead of beat enemies. That is the reason we design this mechanism. We may keep this design except the boss level. We will make the boss to fight the players all the time until the boss is dead.|
 |Collider|104,106,111,<br>121,162|these issues are all about weird collision about bullets and enemies. The reason is most of the sprites are not single pattern. In this case, it is hard to apply one single collider into these sprites. We will add more types of colliders into one sprite. The composite of different colliders is better for these sprites.|
-# Revised Project Schedule
-### Strategy
-Write what our strategy moving forward is then come up with a schedule with deadlines and what we need for each deadline.  
 
-Task: Fancy title  
-Date: Date for completion. The deadline for the task.  
-Components: Things complete as part of the task. (Levels, Mechanics, Feature, Document, etc.)  
-
-| Task | Date | Components |
-|------|------|------------|
