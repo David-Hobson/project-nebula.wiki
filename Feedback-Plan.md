@@ -20,7 +20,7 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 13 | [Bug: Camera not focused on controlled character.](https://github.com/David-Hobson/project-nebula/issues/13) | | | | |
 | 14 | [Suggestion: Controls not fully explained](https://github.com/David-Hobson/project-nebula/issues/14) | | | | |
 | 15 | [Suggestion: Unable to shoot sideways](https://github.com/David-Hobson/project-nebula/issues/15) | | | | |
-| 16 | [Bug: The enemy are only attacking the character I am controlling](https://github.com/David-Hobson/project-nebula/issues/16) |The Enemy only attacks Player 1 |It’s a bug in enemy script. The enemy only choose player 1 as their target. |high | Fix bug in code. Adding player 2 as one of the targets of enemy. The enemy will randomly choose the player 1 or 2|
+| 16 | [Bug: The enemy are only attacking the character I am controlling](https://github.com/David-Hobson/project-nebula/issues/16) |The Enemy only attacks Player 1 |It’s a bug in enemy script. The enemy only choose player 1 as their target. |high | In enemy script, adding player 2 as one of the targets of enemy. The enemy will randomly choose the player 1 or 2|
 | 17 | [Suggestion: Text made clearer in game](https://github.com/David-Hobson/project-nebula/issues/17) | | | | |
 | 18 | [Suggestion: Make game testable with one user](https://github.com/David-Hobson/project-nebula/issues/18) | | | | |
 | 19 | [[Damian] SUGGESTION 1: Remap Analog Movement to Character Aiming](https://github.com/David-Hobson/project-nebula/issues/19) | | | | |
