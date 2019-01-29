@@ -25,7 +25,7 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 18 | [Suggestion: Make game testable with one user](https://github.com/David-Hobson/project-nebula/issues/18) | | | | |
 | 19 | [[Damian] SUGGESTION 1: Remap Analog Movement to Character Aiming](https://github.com/David-Hobson/project-nebula/issues/19) | | | | |
 | 20 | [[Damian] ISSUE 2: Player can exploit Slimes to push them Out of Bounds](https://github.com/David-Hobson/project-nebula/issues/20) | | | | |
-| 21 | [[Damian] ISSUE 3: Enemies cannot do Continuous Damage on Player.](https://github.com/David-Hobson/project-nebula/issues/21) |there is no continuous collision check between two objects |mistake of Default collision function between two objects in unity |medium | build another function to improve the collision check.|
+| 21 | [[Damian] ISSUE 3: Enemies cannot do Continuous Damage on Player.](https://github.com/David-Hobson/project-nebula/issues/21) |there is no continuous collision check between two objects |mistake of Default collision function between two objects in unity |medium | build another function to improve the collision check. We will add a function to empower all the enemies to avoid continuous collision. The players will be pushed back for a certain distance if they collide with the enemies. More Detail in analysis.|
 | 22 | [[Damian] SUGGESTION 4: Add Indicator on UI for Amount of Collected Keys](https://github.com/David-Hobson/project-nebula/issues/22) | | | | |
 | 23 | [[Damian] ISSUE 5: Despawn Keys from Map after being Collected](https://github.com/David-Hobson/project-nebula/issues/23) | | | | |
 | 24 | [[Damian] SUGGESTION 6: Add Split-Screen when Players Move Far Apart](https://github.com/David-Hobson/project-nebula/issues/24) | | | | |
