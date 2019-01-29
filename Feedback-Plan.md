@@ -33,11 +33,8 @@ Strategy: How will it be addressed (Fix bug in code, redesign, etc.)
 | 26 | [[Damian] ISSUE 8: Boss will not Target nor Attack Player 2](https://github.com/David-Hobson/project-nebula/issues/26) |the Enemy does not attack player2 |It’s a bug in enemy script. The enemy only choose player 1 as their target. | High| Same as [Issue #16](https://github.com/David-Hobson/project-nebula/issues/16) Fix bug in code|
 | 27 | [[Damian] SUGGESTION 9: Blue Highlight on "Start" Button is Confusing](https://github.com/David-Hobson/project-nebula/issues/27) | User is confused with the blue colour button | User has their own taste | low | Keep the blue colour |
 | 28 | [[Damian] SUGGESTION 10: Increase Crystal's Travel Speed](https://github.com/David-Hobson/project-nebula/issues/28) | User feels the collectibles should be faster than the player | Current design has pickups travel same speed as player | Low | Will increase the speed of collectible pickup |
-| 29 | [ISSUE: Multiple menu options highlighted](https://github.com/David-Hobson/project-nebula/issues/29) | Menus are highlighted |two controlling methods are used at the same time
- |low | only gamepad is going to be used|
-| 30 | [ISSUE: Controls option is permanently highlighted](https://github.com/David-Hobson/project-nebula/issues/30) | Menus are highlighted | It’s a bug in animator. Highlight option was selected
- | high|Same as issue #53, #144. Will be fixed in unity
- |
+| 29 | [ISSUE: Multiple menu options highlighted](https://github.com/David-Hobson/project-nebula/issues/29) | Menus are highlighted |two controlling methods are used at the same time|low |only gamepad is going to be used|
+| 30 | [ISSUE: Controls option is permanently highlighted](https://github.com/David-Hobson/project-nebula/issues/30) | Menus are highlighted|It’s a bug in animator. Highlight option was selected|high|Same as issue #53, #144. Will be fixed in unity|
 | 31 | [ISSUE: Cannot rotate gun to face left](https://github.com/David-Hobson/project-nebula/issues/31) | | | | |
 | 32 | [ISSUE: Gun direction does not follow joystick direction](https://github.com/David-Hobson/project-nebula/issues/32) | | | | |
 | 33 | [SUGGESTION: Feedback sound when players collect crystals](https://github.com/David-Hobson/project-nebula/issues/33) | Collecting Nebulite does nothing | Game gives no feedback for collectibles | High | Current design has plans for sound and on screen display for Nebulite |
