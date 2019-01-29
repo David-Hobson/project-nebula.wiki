@@ -8,3 +8,8 @@ Components: Things complete as part of the task. (Levels, Mechanics, Feature, Do
 
 | Task | Date | Components |
 |------|------|------------|
+| Fixing issues| Feb 4th | Fixing all the bugs and issues, close what is unnecessary |
+
+| Issue # | Name | Why | What | Priority | Strategy|
+|:-------:|------|-----|------|----------|---------|
+| 7 | [Suggestion: Add Sound Controls](https://github.com/David-Hobson/project-nebula/issues/7) | Game's volume was too loud | User had no ability to decrease the volume for the game | Low | Options for user's to customize is part of the design yet to be implemented |
