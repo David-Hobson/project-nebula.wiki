@@ -9,11 +9,11 @@ Components: Things complete as part of the task. (Levels, Mechanics, Feature, Do
 | Task | Date | Components |
 |------|------|------------|
 | Fixing issues|Feb 4th| Fixing all the bugs and issues, close what is unnecessary |
-|Add more levels|| Finish adding levels |
-|Add shops||Finish adding shops|
-|Add world maps||Finish adding world maps|
-|Add world selection||Finish adding world selection|
-|Complete requirements document||Finish completing requirements document|
-|Testing game play|| Finish testing game play |
-| Come up presentation ||Get the presentation ready |
-||||
+|Add more levels|Feb 11th| Finish adding levels |
+|Add shops|Feb 18th|Finish adding shops|
+|Add world maps|Feb 25th|Finish adding world maps|
+|Add world selection|Mar 4th|Finish adding world selection|
+|Add tutorials|Mar 11th|Finish adding tutorials|
+|Complete requirements document|Mar 18th|Finish completing requirements document|
+|Testing game play|Mar 25th| Finish testing game play |
+| Come up presentation |Apr 1st|Get the presentation ready |
