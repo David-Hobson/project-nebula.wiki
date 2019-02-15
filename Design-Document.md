@@ -57,6 +57,8 @@ There are multiple menus throughout the game such as the main menu, pause menu, 
 
 The basic concept of the main menu:
 
+![](https://github.com/David-Hobson/project-nebula/blob/master/Art_Assets/Menu/main-menu.png)
+
 ***
 
 **How does a player ”die”/fail a level? Is it from health=0, falling off screen, getting stuck, etc? What happens when they do? How do they continue?**
