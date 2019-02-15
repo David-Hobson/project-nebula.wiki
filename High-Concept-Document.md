@@ -108,8 +108,7 @@ controller to the PC (Assume a Playstation 4 dual-shock controller for the follo
   * Movement will be input using the left analog stick
   * Aiming of the weapons will be done with the right analog stick
   * “X” Will be used for basic action commands such as progressing through text boxes and interacting with the environment
-  * “O” will be used for a form of “defend” mechanic and also used in menus for cancel/returning
-  * The direction inputs will be used to switch between different weapons and/or power ups
-  * “R2” will be used to shoot your blaster
+  * “O” will be used for a form of “dash” mechanic and also used in menus for cancel/returning
+  * “R1” will be used to shoot your blaster
   * “Options” will be used as a menu/pause feature
   * The remaining buttons will be used for various upgrade features later in development
