@@ -33,7 +33,7 @@ The overall goal of this project is to enhance the skills of the student develop
 ### Dr. Jacques Carette, McMaster University
 Professor for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. Dr. Carette is the main administrator for the project course and final grades. Requirements specifically delivered by him must be accomodated. 
 
-### Sasha Sorraine, McMaster University
+### Sasha Soraine, McMaster University
 Teaching Assistant for the Software Engineering (Game Design) Capstone Project: SFWRENG 4GP6. While working under Dr. Carette, Sorraine will assist students during the course project and provide feedback by grading various milestones that are submitted by the student developers. 
 
 ### Team Nebula, McMaster University
@@ -184,11 +184,8 @@ Players will move on their own and will need to work together in order to solve 
 26 | Loading a Saved Game | Player1 | Key input(IN), saved game conditions(OUT)
 27 | Using Map | Player1 or Player2 | Key input(IN), World map(OUT)
 28 | Viewing Player Status | Player1 or Player2 | Key input(IN), Player status(OUT)
-29 | Using Items | Player1 or Player2 | Key input(IN), success Boolean(OUT)
-30 | Viewing Action Log | Player1 or Player2 | Key input(IN), action log(OUT)
-31 | Unpausing the Game | Player1 or Player2 | Key input(IN)
-32 | Controlling Cutscenes | Player1 or Player2 | Key input(IN)
-33 | Viewing Inventory | Player1 or Player2 | Key input(IN), Player Inventory(OUT)
+29 | Unpausing the Game | Player1 or Player2 | Key input(IN)
+30 | Viewing Arsenal | Player1 or Player2 | Key input(IN), Player Inventory(OUT)
 
 
 ### Individual Product Use Cases
@@ -217,7 +214,7 @@ PUC NO. 4 | Event: Movement In-Game
 |-----|-----|
 Trigger	| The players input a directional input.
 Preconditions | Players are in the game world; Players are in control of their character 
-Procedure | 1.	Get direction of movement <br> 2.	Increase speed in the direction the player wants to move <br> 3.	Move the player character until no direction is given
+Procedure | 1.	Get direction of movement <br> 2.	Increase speed in the direction the player wants to move <br> 3.	Move the player character until no direction is given or the player has collided with an enemy or the level environment
 Outcome	| The player character is moved in the direction inputted until no further directions are given. 
 
 PUC NO. 5 | Event: Firing Weapons
@@ -227,12 +224,12 @@ Preconditions |	Players are in a world level in the game world; Players are in c
 Procedure |	1.	Get direction of aim <br>2.	Fire projectile in direction of aim <br> 3.	Continuously fire until key input is released or ammo count hits zero
 Outcome | Player(s) will fire continuously until command is released or ammo count is zero. 
 
-PUC NO. 6 |	Event: Upgrading Weapons
+PUC NO. 6 |	Event: Upgrading Armour, Speed, and Health
 |-----|-----|
-Trigger |	Player that entered the menu selects a weapon upgrade to purchase from base menu.
+Trigger |	Player that entered the menu selects an upgrade to purchase from base menu.
 Preconditions |	Players are in the game world at home base; Players are in control of their character.
-Procedure |	1.	Check that players have enough nebulite to purchase upgrade <br> 2.	Upgrade selected weapon if condition 1 is met <br> 3.	Display “Need more nebulite to purchase this upgrade”
-Outcome |	Selected upgrade is applied to weapon or “Need more nebulite to purchase this upgrade” is shown. 
+Procedure |	1.	Check that players have enough nebulite to purchase an upgrade <br> 2.	Upgrade selected if condition 1 is met <br> 3.	Display “Need more nebulite to purchase this upgrade”
+Outcome |	Selected upgrade is applied or “Need more nebulite to purchase this upgrade” is shown. 
 
 PUC NO. 7	| Event: Player Dies
 |-----|-----|
@@ -388,40 +385,19 @@ Preconditions |	Players are in the game world; Players are in control of their c
 Procedure |	1.	Determine which player has selected status option <br> 2.	Display player health and weapon status
 Outcome |	Player status is displayed. 
 
-PUC NO. 29	| Event: Using Items
-|-----|-----|
-Trigger	| Either players uses key input to activate item in inventory. 
-Preconditions | Players in a world level in the game world; Players are in control of their characters.
-Procedure |1.	Determine which item is selected in the inventory <br> 2.	Activate item effect <br> 3.	Decrease item count by 1 from player’s inventory or remove item from inventory if item count = 0
-Outcome | Item has been used by player and item count has been reduced by 1 or item has been removed from inventory if item count = 0.
-
-PUC NO. 30	| Event: View Action Log
-|-----|-----|
-Trigger	| Either player hits key input for the action log. 
-Preconditions | Players in the game world; Players are in control of their characters.
-Procedure | 1.	Track missions throughout the game and their completion <br> 2.	Display missions that need to be completed <br> 3. Keep menu open until player decides to close it
-Outcome | The players can see missions that need to be completed until they choose to close the action log.
-
-PUC NO. 31 | Event: Unpausing the Game
+PUC NO. 29 | Event: Unpausing the Game
 |-----|-----|
 Trigger	| The player selects the pause button.
 Preconditions |	The players are in the game world; The pause menu is open.
 Procedure |	1.	Resume real-time play <br> 2.	Disable un-pause option
 Outcome |	The game resumes play.
 
-PUC NO. 32	| Event: Controlling Cutscenes
+PUC NO. 30	| Event: Viewing Arsenal
 |-----|-----|
-Trigger | A player pauses during a cutscene.
-Preconditions |	A cutscene is currently playing. 
-Procedure |	1.	Display cutscene options <br> 2.	If the player skips scene, then end the cutscene, return control to player, and resume game where cutscene would have ended <br> 3.	If player selects to resume scene, then resume play
-Outcome | The cutscene is paused and then either skipped or resumed.
-
-PUC NO. 33	| Event: Viewing Inventory
-|-----|-----|
-Trigger | Either player opens the inventory.
-Preconditions |	Players are in the game world; Players are in control of their character.
-Procedure | 1.	Determine what items are in the inventory <br> 2. Display items in inventory with a short description and a count of the item
-Outcome | Inventory is open and items with their counts and descriptions can be seen and selected.
+Trigger | Either player opens the arsenal.
+Preconditions |	Players are in the world select stage; Players are in control of their character.
+Procedure | 1. Check if players are in the world select stage. <br> 2.	Determine what upgrades and weapons are in the arsenal. <br> 3. Display items in arsenal with a short description.
+Outcome | Arsenal is open and items with their counts and descriptions can be seen and selected.
 
 
 ## Functional Requirements
@@ -529,13 +505,12 @@ Conflict: N/A|	Supporting Material: N/A
 
 ID: F-12|	Type: Functional
 | ------ | ----- |
-PUC: 33|	Originator: Karnvir Bining(October 15, 2018)
-Description|	The system must display the player's inventory.
-Rationale|	Players want to be able to see which items they have collected and can be used as they play the game.
-Fit Criterion|	The system will display items that the player's have collected in the inventory with a short description and count of each item displayed as well. 
+PUC: 30|	Originator: Karnvir Bining(October 15, 2018)
+Description|	The system must display the player's arsenal.
+Rationale|	Players want to be able to see which upgrades and weapons they have bought which can be equipped.
+Fit Criterion|	The system will display upgrades and weapons that the player's have bought in their arsenal with a short description.
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
 Conflict: N/A|	Supporting Material: N/A
-
 
 ID: F-13|	Type: Functional
 | ------ | ----- |
@@ -576,18 +551,18 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-17|	Type: Functional
 | ------ | ----- |
 PUC: 6, 14, 25|	Originator: Zhenjiang Yang(October 15, 2018)
-Description|	Players can upgrade their weapons using nebulite.
-Rationale|	Players need to be able to spend their in-game currency (nebulite) and require stronger weapons to keep up with the game's difficulty curve.
-Fit Criterion|	Players will be able to upgrade and equip their weapons at home base, using acquired nebulite as currency. 
+Description|	Players can upgrade their character and buy weapons using nebulite.
+Rationale|	Players need to be able to spend their in-game currency (nebulite) and acquire stronger weapons/upgrades to keep up with the game's difficulty curve.
+Fit Criterion|	Players will be able to upgrade and equip their weapons at home base/world select, using acquired nebulite as currency. 
 Satisfaction: 3	Dissatisfaction: 5|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
 ID: F-18|	Type: Functional
 | ------ | ----- |
 PUC: 6, 14, 25|	Originator: Zhenjiang Yang(October 15, 2018)
-Description|	The system must recognize when a player has purchased and/or equipped a weapon upgrade.
+Description|	The system must recognize when a player has purchased and/or equipped an upgrade or weapon.
 Rationale|	Purchased weapons should stay unlocked and equipped weapons should be equipped until switched out by either player.
-Fit Criterion|	The system will keep purchased weapons unlocked and will track the equipped weapon. 
+Fit Criterion|	The system will keep purchased weapons or upgrades unlocked and will track the equipped weapon. 
 Satisfaction: 3	Dissatisfaction: 5|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
@@ -711,7 +686,7 @@ Conflict: N/A|	Supporting Material: N/A
 ID: F-32|	Type: Functional
 | ------ | ----- |
 PUC: 21|	Originator: Karnvir Bining(October 15, 2018)
-Description|	Players can go invulnerable for a moment dodging enemy attacks and traps.
+Description|	Players can go invulnerable for a moment dashing through enemy attacks and traps.
 Rationale|	Players should have some flexibility to their battle mechanics and puzzle solving.
 Fit Criterion|	Players will have a dodge button that allows them to go invulnerable to enemy attacks and traps momentarily.
 Satisfaction: 3	Dissatisfaction: 4|	Priority: low
@@ -801,113 +776,86 @@ Conflict: N/A|	Supporting Material: N/A
 
 ID: F-42|	Type: Functional
 | ------ | ----- |
-PUC:  30|	Originator: Zuodong Xie(October 15, 2018)
-Description|	Players can view the action log.
-Rationale|	Players can view the action log if they need a reminder of what to do. 
-Fit Criterion|	The system will track major and minor missions that need to be completed and will display them to players when selected.
-Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
-Conflict: N/A|	Supporting Material: N/A
-
-ID: F-43|	Type: Functional
-| ------ | ----- |
-PUC:  31|	Originator: Karnvir Bining(October 15, 2018)
+PUC:  29|	Originator: Karnvir Bining(October 15, 2018)
 Description|	The game un-pauses after it has been paused.
 Rationale|	Players need a way to continue the game after a pause.
 Fit Criterion|	Players can hit the pause button to un-pause the game.
 Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-44|	Type: Functional
+ID: F-43|	Type: Functional
 | ------ | ----- |
-PUC:  31|	Originator: Karnvir Bining(October 15, 2018)
+PUC:  29|	Originator: Karnvir Bining(October 15, 2018)
 Description|	The system un-pauses the game and resumes all tasks.
 Rationale|	If the system can't resume all the tasks, then the game cannot continue.
 Fit Criterion|	When a player un-pauses the system resumes all tasks that were previously paused.
 Satisfaction: 5	Dissatisfaction: 5|	Priority: Very High
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-45|	Type: Functional
+ID: F-44|	Type: Functional
 | ------ | ----- |
-PUC:  32|	Originator: Karnvir Bining(October 15, 2018)
-Description|	Players can pause during a cutscene and choose to skip or resume it.
-Rationale|	Players should have the ability to pause during a cutscene if they need a break. Alternatively, they should also be allowed to skip the cutscene entirely 
-Fit Criterion|	Players can choose to pause a cut scene. Once paused they can skip the cutscene or resume the cutscene. 
-Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
-Conflict: N/A|	Supporting Material: N/A
-
-ID: F-46|	Type: Functional
-| ------ | ----- |
-PUC:  32|	Originator: Karnvir Bining(October 15, 2018)
-Description|	The system allows for pausing, skipping or resuming of a cutscene.
-Rationale|	The system needs to respond to the players choice to pause, skip or resume a cutscene.
-Fit Criterion|	The system pauses all running tasks when the player inputs a pause on a cutscene. The system can also un-pause the cutscene and resume tasks if the player selects resume. Finally, the system will end the playback and load the post cutscene game state if skip scene is selected.
-Satisfaction: 3	Dissatisfaction: 4|	Priority: Low
-Conflict: N/A|	Supporting Material: N/A
-
-ID: F-47|	Type: Functional
-| ------ | ----- |
-PUC:  6, 10, 33|	Originator: Connor Simpson(November 15, 2018)
+PUC:  6, 10, 30|	Originator: Connor Simpson(November 15, 2018)
 Description|	Players can access a shop to purchase new weapons and upgrades for Nebulite.
 Rationale|	Players need some place that allows them to improve their characters. 
 Fit Criterion|	Players will be able to upgrade and purchase new weapons at the shop, using acquired nebulite as currency.
 Satisfaction: 4	Dissatisfaction: 4|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-48|	Type: Functional
+ID: F-45|	Type: Functional
 | ------ | ----- |
-PUC:  |	Originator: David Hobson(Dec 9, 2018)
+PUC: 5 |	Originator: David Hobson(Dec 9, 2018)
 Description|	Weapon position must be tracked and animated.
 Rationale|	Players need feedback to determine the direction they are shooting. 
 Fit Criterion|	Players will use the right stick to aim their weapon.
 Satisfaction: 2	Dissatisfaction: 5|	Priority: High
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-49|	Type: Functional
+ID: F-46|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: David Hobson(Dec 9, 2018)
+PUC: 4 |	Originator: David Hobson(Dec 9, 2018)
 Description|	Player movement and direction must be animated
 Rationale|	Players need feedback to determine they are moving in a certain direction. 
 Fit Criterion|	Players will use the left stick to animate the player movement
 Satisfaction: 3	Dissatisfaction: 5|	Priority: High
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-50|	Type: Functional
+ID: F-47|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: David Hobson(Dec 9, 2018)
+PUC: 6 |	Originator: David Hobson(Dec 9, 2018)
 Description|	The system needs to track each player's Armour and increase it or decrease based on the given circumstances.
 Rationale|	System needs to properly apply armour increases and decreases so that players are not cheated.
 Fit Criterion|	The system will track and display player armour, along with any increases or decreases of armour based on enemy attacks and restore armour retrievals.
 Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-51|	Type: Functional
+ID: F-48|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: David Hobson(Dec 9, 2018)
+PUC: 6 |	Originator: David Hobson(Dec 9, 2018)
 Description|	The system needs to track each player's Speed and increase it or decrease based on the given circumstances.
 Rationale|	System needs to properly apply speed increases and decreases so that players are not cheated.
 Fit Criterion|	The system will track and display player speed, along with any increases or decreases of armour based on enemy attacks, traps, or specific interactions
 Satisfaction: 3	Dissatisfaction: 3|	Priority: Low
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-52|	Type: Functional
+ID: F-49|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: David Hobson(Dec 9, 2018)
+PUC: 25 |	Originator: David Hobson(Dec 9, 2018)
 Description|	Player must be able to equip a weapon.
 Rationale|	Different weapons need to be equipped so the player can use them.
 Fit Criterion|	The system will track which gun is equipped and display the current gun along with its ammo count.
 Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-53|	Type: Functional
+ID: F-50|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: David Hobson(Dec 9, 2018)
+PUC: 4, 11, 21 |	Originator: David Hobson(Dec 9, 2018)
 Description|	System must track the players position and provide feedback to where the players are located.
 Rationale|	Players need to know what state they are in when playing in a level.
 Fit Criterion|	The system will track the midpoint between both players during regular gameplay.
 Satisfaction: 5	Dissatisfaction: 5|	Priority: High
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-54|	Type: Functional
+ID: F-51|	Type: Functional
 | ------ | ----- |
 PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
 Description|	System must track when a puzzle is in progress.
@@ -916,22 +864,31 @@ Fit Criterion|	The system will track when a puzzle is started and progressing.
 Satisfaction: 3	Dissatisfaction: 3|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-55|	Type: Functional
+ID: F-52|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
+PUC: 12, 20|	Originator: Karnvir Bining(Dec 9, 2018)
 Description|	System must track if a puzzle is failed.
 Rationale|	Game must act accordingly when a puzzle has failed. 
 Fit Criterion|	The system will track if a puzzles conditions have failed throughout the puzzle. 
 Satisfaction: 4	Dissatisfaction: 4|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-56|	Type: Functional
+ID: F-53|	Type: Functional
 | ------ | ----- |
-PUC: |	Originator: Karnvir Bining(Dec 9, 2018)
+PUC: 12, 20|	Originator: Karnvir Bining(Dec 9, 2018)
 Description|	Players need to be rewarded when a puzzle is completed.
 Rationale|	Equipment or or new paths need to be given to players when they complete a puzzle.
 Fit Criterion|	The system will reward players when the puzzle requirements have been met.
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Medium
+Conflict: N/A|	Supporting Material: N/A
+
+ID: F-54|	Type: Functional
+| ------ | ----- |
+PUC: 27 |	Originator: David Hobson(February 15, 2019)
+Description|	Mini-map must be updated with revealed area of the character.
+Rationale|	The user will need to know what places they have been and where to go next, also gives them an outline of the entire level area.
+Fit Criterion|	The map reveal more as players move to different rooms.
+Satisfaction: 3	Dissatisfaction: 2|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
 ### Core Mechanics
@@ -959,8 +916,8 @@ F-34 - F-46
 ID: 9-1 | Type: Non-functional (Look and Feel)
 |-----|-----|
 PUC: N/A | Originator: David Hobson
-Description | The game should follow industry standards for top down shooter games.
-Rationale | The game must feel easy to play. It shouldn't feek unfamilar to those familar with the genre. 
+Description | The game should follow intuitive controls for top down shooter games.
+Rationale | The game must feel easy to play. It shouldn't feel unfamiliar to those familiar with the genre. 
 Fit Criterion | The game will include a title screen, top down camera, and projectile dodging. 
 Satisfaction: 4 Dissatisfaction: 3 | Priority: High
 Conflicts: N/A | Supporting Material: N/A
@@ -982,6 +939,24 @@ Description | The game should be set in a sci-fi space envrionment.
 Rationale | The game world is set in a sci-fi space future. 
 Fit Criterion | There are celestial objects, futurstic technology and alien creatures.
 Satisfaction: 4 Dissatisfaction: 3 | Priority: High
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 9-4 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: 13,14 | Originator: David Hobson
+Description | New mechanics should be introduced in a slow pace.
+Rationale | Users may be overwhelmed with new puzzle mechanics, therefore the user should be eased into these new mechanics properly either through a tutorial or other means.
+Fit Criterion | Tutorial or necessary information provided to user when a new mechanic is introduced.
+Satisfaction: 2 Dissatisfaction: 5 | Priority: Medium
+Conflicts: N/A | Supporting Material: N/A
+
+ID: 9-5 | Type: Non-functional (Look and Feel)
+|-----|-----|
+PUC: 13,14 | Originator: David Hobson
+Description | Keep worlds consistent
+Rationale | Try to keep the enemies, objects, and environments in the different worlds consistent.
+Fit Criterion | Environments are designed and checked over to make sure they are consistent and complete.
+Satisfaction: 3 Dissatisfaction: 3 | Priority: Low
 Conflicts: N/A | Supporting Material: N/A
 
 
