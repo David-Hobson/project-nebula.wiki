@@ -1,6 +1,6 @@
 # Implementation Outline
 
-## code for functions and scripts can be found on the "developing-david-2" branch
+## code for functions and scripts can be found on the "master" branch under <br> The Aluben Mission -> Assets -> Resources -> Scripts
 
 Requirement | Function | Location
 |-----------|----------|---------|
@@ -59,5 +59,64 @@ Requirement | Function | Location
 53 | CompletePuzzle | Grab |
 54 | Minimap |  |
 
+
+Script Name | Function 
+|-----------|----------|
+| ActiveStateToggler | Setting GameObjects active or inactive |
+| ApplicationManager | Quitting the application |
+| AudioTrigger | Trigger audio when entering a 2D collider and stop audio when exiting 2D collider|
+| Bat | Enemy script |
+| BeamControler | Logic behind beam ability for players |
+| Boss | Base boss enemy script |
+| ButtonTrigger | Space puzzle function |
+| CameraControl| Main camera script to ensure both players are visible on screen |
+| ChangeColour | Changes colour of GUI items on the main menu |
+| Demon | Enemy script |
+| DesertPuzzle| Logic for the desert world's puzzle |
+| Dialogue | Stores dialogue information for dialogue boxes |
+| DialogueManager| Manages dialogue throughout the game |
+| DialogueTrigger | Triggers dialogue |
+| DragMe| Allows for certain surfaces to be dragged |
+| Dragon | Enemy script |
+| DropMe | Drops dragged surface |
+| DroppedItem | Has items dropped from enemies or objects move towards player |
+| GameController | Controls game events |
+| Gecko | Enemy script |
+| Ghost | Enemy script |
+| Grab | Grab ability logic and spirit forest puzzle logic |
+| HUDController | Controls all HUD logic |
+| HealMage | Mage healers logic for spirit forest boss |
+| HomeWorldManager | Manages home world dialogue and world selection from home world |
+| Inventory | Player inventory logic including, displaying, adding, and using items |
+| Item | Base item script |
+| LevelChange | Changes level |
+| LoadSceneOnClick | Loads scene on click |
+| LoadingScene | Setup Loading time and loading screen between world logic |
+| Mage | Mage boss script |
+| MuzzleFlashScript | Used to destroy player bullet objects |
+| Nebulite | Handle all nebulite logic, including collecting, total, and resetting |
+| NewEnemy | Base script for new enemies |
+| P1BulletShot | Creates player1 bullets and provides logic for trajectory and acceleration |
+| P2BulletShot | Creates player2 bullets and provides logic for trajectory and acceleration |
+| PlayerController | Player logic is all stored in this class. i.e. movement, firing weapons, health, armour, and speed |
+| PuzzleSwitches | Space puzzle logic |
+| QuitOnClick | Quit game on click |
+| ResizePanel| Adjustments for dialogue boxes |
+| RobotBoss | Robot boss script |
+| SaveLoad | Basic saving and loading functions |
+| Scorpion | Enemy script |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+| ScrollDetailTexture | Dialogue scrolling logic |
+
+
+
 **Design Decisions:** <br>
-The Aluben Mission was made with the idea that each level would have harder enemies as the player progressed and new abilities that the player would learn for each world's puzzle. This is what guided our final implementation. The enemies have been made very simple to add with a base "NewEnemy" script that is called in each enemies respective script with it's unique base values. This makes adding new enemies effortless and accessible as we design new levels. The "PlayerController" script has been the most intensive as it requires the base movement and firing abilities but also needs to have each new ability that is designed for the unique world puzzles. For this reason, we have designed scripts such as "Grab" and "BeamController" which handle the majority of the abilities functionality along with the respective puzzle logic. We then add in simpler functions like "GetIsHolding" and "ToggleEnergyLink" into the "PlayerController" script. This allows for modularity and less cluttered code. Having this type of setup has allowed us to create a solid base that is easily scalable, allowing us to focus on being creative and coming up with unique abilities and levels.
+The Aluben Mission was made with the idea that each level would have harder enemies as the player progressed and new abilities that the player would learn for each world's puzzle. This is what guided our final implementation. The enemies have been made very simple to add with a base "NewEnemy" script that is called in each enemies respective script with it's unique base values. This makes adding new enemies effortless and accessible as we design new levels. The "PlayerController" script has been the most intensive as it requires the base movement and firing abilities but also needs to have each new ability that is designed for the unique world puzzles. For this reason, we have designed scripts such as "Grab", "BeamControler", and "DesertPuzzle" which handle the majority of the abilities functionality along with the respective puzzle logic. We then add in simpler functions like "GetIsHolding" and "ToggleEnergyLink" into the "PlayerController" script. This allows for modularity and less cluttered code. Having this type of setup has allowed us to create a solid base that is easily scalable, allowing us to focus on being creative and coming up with unique abilities and levels.
