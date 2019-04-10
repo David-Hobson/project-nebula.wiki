@@ -57,4 +57,4 @@ Requirement | Function | Location
 51 | CompletePuzzle | Grab |
 52 | CompletePuzzle | Grab |
 53 | CompletePuzzle | Grab |
-54 | minimap |  |
+54 | Minimap |  |
