@@ -106,16 +106,16 @@ Script Name | Function
 | SaveLoad | Basic saving and loading functions |
 | Scorpion | Enemy script |
 | ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-| ScrollDetailTexture | Dialogue scrolling logic |
-
+| SelectOnInput | Button press logic for menus |
+| Shop | Shop logic including buying, and upgrading weapons |
+| ShowSliderValue | Label slider value |
+| Snake | Enemy script |
+| Tentacle | Boss attack script. Special boss attack logic |
+| TiltWindow | Tilts window |
+| TrackProjectile | Tracks player projectiles after they are fired |
+| UI | Controls order of scenes based on events |
+| UIAppear | Has conditions for UI to appear |
+| Weapon | Weapon base script |
 
 
 **Design Decisions:** <br>
