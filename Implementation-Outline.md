@@ -58,3 +58,6 @@ Requirement | Function | Location
 52 | CompletePuzzle | Grab |
 53 | CompletePuzzle | Grab |
 54 | Minimap |  |
+
+Design Decisions:
+The Aluben Mission was made with the idea that each level would have harder enemies as the player progressed and new abilities that the player would learn for each world's puzzle. The coupled with a unique boss for most worlds is what lead to the implementation that we went with. The enemies have been made very simple to add with a base "NewEnemy" script that can be simply be called in each new enemies respective class with it's unique base values. This makes adding new enemies very easy as we design new levels. The "PlayerController" script has been the most intensive as it requires the base movement and firing abilities but also needs to have each new ability that is designed. For this reason we have designed scripts such as "Grab" and "BeamController" which handle the majority of the abilities functionality along with puzzle logic as we flesh them out. We then add in simpler functions like "GetIsHolding" and "ToggleEnergyLink" into the "PlayerController" script. This allows for modularity and less clutter code. 
