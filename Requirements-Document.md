@@ -882,14 +882,6 @@ Fit Criterion|	The system will reward players when the puzzle requirements have 
 Satisfaction: 3	Dissatisfaction: 4|	Priority: Medium
 Conflict: N/A|	Supporting Material: N/A
 
-ID: F-54|	Type: Functional
-| ------ | ----- |
-PUC: 27 |	Originator: David Hobson(February 15, 2019)
-Description|	Mini-map must be updated with revealed area of the character.
-Rationale|	The user will need to know what places they have been and where to go next, also gives them an outline of the entire level area.
-Fit Criterion|	The map reveal more as players move to different rooms.
-Satisfaction: 3	Dissatisfaction: 2|	Priority: Medium
-Conflict: N/A|	Supporting Material: N/A
 
 ### Core Mechanics
 The following functional requirements relate to core mechanics of The Aluben Mission; 
